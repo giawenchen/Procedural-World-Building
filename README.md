@@ -4,6 +4,30 @@ Student project for Cornell Tech **Procedural World Building**.
 
 I am learning to build a procedural planet in the browser using React, TypeScript, and Three.js. My notes record the prompts I try, the changes I observe, and screenshots of each experiment.
 
+The coastal habitat refinement adds a seeded underwater channel, separate kelp blades and shared matte discovery props. [Progress and screenshots](docs/tutorials/2026-11-30%20-%20Progress%20Log.md) document the current visual checks and limits.
+
+## Final submission
+
+The final hand-in links, documentation map, procedural-content summary, debug-layer notes, asset disclosure and learning journey are collected in [FINAL_SUBMISSION_LINKS.md](FINAL_SUBMISSION_LINKS.md). The public website link is filled in there after the production deployment is verified.
+
+## Birthday Atlas — local November 17 prototype
+
+Open `?birthdays=1` on the local app to explore 13 researched institution markers, a seasonal globe and one complete Sekiu birthday journey. Photograph discoveries, write notes and download a scrapbook card. The new articulated otter and bay are separate from the earlier study scenes. This route has **not been published**. The November 17 forest-coast art pass unifies the globe, bay, underwater view and card UI with cool blue water, pale paper and seeded conifers. Surface reflections are planar approximations; animal behavior remains the existing bounded journey.
+
+**Local update (November 19):** Sekiu and her two companions in the bay are now an otter authored in Blender that plays nine hand-keyed clips (`art/otter-cove-rig/`). The journey itself is unchanged. The clips are authored for appeal, not recorded behavior; seven are first passes awaiting review. The shore study, bay composition and Otter Cove still use their earlier otters. [November 19 log](docs/tutorials/2026-11-19%20-%20Progress%20Log.md)
+
+**Local update (November 20):** The bay floor deepens away from shore. Eelgrass, bull kelp and stylized deep accents follow an imagined Pacific Northwest shelf; pink branching forms are art accents, not tropical coral. [November 20 log](docs/tutorials/2026-11-20%20-%20Progress%20Log.md)
+
+[Birthday Atlas tutorial](docs/tutorials/24%20-%20Birthday%20Atlas%20-%20A%20World%20Worth%20Remembering.md) · [Progress screenshots](docs/tutorials/2026-11-17%20-%20Progress%20Log.md)
+
+The November 18 local shader study adds a **Light & weather** panel in the bay. Solar hour, month, illustrative weather and wind drive directional light, cooler shadows, distance haze, water reflections and wet surfaces. It is a visual environment model; kelp growth and prey availability are not yet coupled to it. [Controls, comparisons and limits](docs/tutorials/26%20-%20Coastal%20Light%20-%20Shaders%20Weather%20and%20Time.md).
+
+## Procedural shore — local visual study
+
+Open `?shorestudy=1` on the local app. One small bay combines branched trees, clustered grass, depth-colored water and the existing articulated Sekiu. Compare seasons on the same terrain, change tide height, and explore shared wind response. This is a local reference-review slice, not an approved replacement for the full world or a new feeding simulation.
+
+[Shore tutorial and screenshots](docs/tutorials/25%20-%20A%20Procedural%20Shore%20-%20Shape,%20Seasons%20and%20Shared%20Fields.md)
+
 ## Pocket Island — independent phone experience
 
 [Open Pocket Island](https://fieldwork-pocket-island.jc3785.chatgpt.site/) · [Scan the QR code](docs/tutorials/images/2026-10-14/06-pocket-island-qr.png) · [Gesture tutorial](docs/tutorials/19%20-%20A%20World%20in%20Your%20Hands.md)
@@ -120,4 +144,54 @@ The tutorials are also accessible through my Obsidian vault. Images stay beside 
 
 ## Session 8 — Agents and ecosystem feedback
 
-The local desktop app now has a separate Agents workspace (`?agents=1`). Click an individual bird to inspect its need, perception radius, state and reason; adjust flocking and visitor rules; then trace spills and rainfall into creek conditions and seed dispersal. Use `cd app && npm run dev` to preview it locally. [Session 8 tutorial and controlled experiment plan](docs/tutorials/22%20-%20Session%208%20-%20Agents,%20Flocking%20and%20Ecosystems.md) · [November 3 progress log](docs/tutorials/2026-11-03%20-%20Progress%20Log.md). This local desktop study has not been published.
+The local desktop **Otter Cove** workspace (`?agents=1`) explores a shared coastal habitat with eight sea otters. Residents forage, yield contested food, care for a pup, rest together and respond to close visitors. Tide and current affect movement; consuming urchins changes kelp grazing. The original whole-world workspaces and independent phone experience remain available. [Otter Cove tutorial](docs/tutorials/23%20-%20Otter%20Cove%20-%20Social%20Agents%20and%20Shared%20Habitat.md) · [progress and screenshots](docs/tutorials/2026-11-04%20-%20Progress%20Log.md). This update is local and has not been pushed or deployed.
+
+
+**Local Otter Cove update (November 4):** use **Follow a meal** to travel through the kelp forest with an otter, then watch surface food handling. Pause and **+1 s** expose each state. Sleep now has visible closed eyes and Zzz. [Tutorial 23](docs/tutorials/23%20-%20Otter%20Cove%20-%20Social%20Agents%20and%20Shared%20Habitat.md) includes the new screenshots and model limits. This revision has not been deployed.
+
+### Local waterline composition study
+
+Open `http://127.0.0.1:5173/?baystudy=1` to review one bounded underwater composition with a low perspective camera and limited orbit movement. This is a separate art-direction blockout with shaped rock volumes, procedural kelp ribbons, approximate screen-space refraction and the existing otter, awaiting visual review. It does not replace the birthday bay. See the November 17 progress log for the screenshot and limits.
+
+### Local wild-habitat experiment — November 30
+
+Birthday Bay now links seeded substrate and depth, underwater light, kelp, finite food and resource-driven otters. Open **Bay → Habitat** to keep a seed, change bay opening/shelf/rockiness or turbidity, and run a fixed-camera 12-day paired experiment. The birthday/postcard flow remains. [Tutorial and limits](docs/tutorials/27%20-%20From%20Aquarium%20to%20Wild%20Habitat.md). Local only; no new deployment.
+
+**Institution art:** All ten visible North American places now share v4 paintings across the map, selected cards and Places collection. Following the accepted Seattle v3 direction, quieter surfaces retain roof thickness, recessed windows and broad painted shadow planes. All ten files and browser images were verified; final style review remains pending. These are transparent 2D landmarks, not surveyed 3D models. [Artwork and provenance](art/institution-art-v4-notes.md).
+
+**Procedural-world follow-up implemented:** Seattle now opens an embedded official camera and a separate northern sea-otter wild habitat. Sea-otter species select an illustrative Washington or central California profile; the map month transfers into the bay. Profile, sheltered/exposed configuration and seed generate the coast, seabed, substrate and planting. A shared approximate local-flow field drives water, kelp and otter effort. Returning to Atlas/Postcard preserves the mounted experiment; new photos retain habitat context. These are teaching profiles, not surveyed coves or a validated fluid/ecological model. [Implementation and limits](docs/tutorials/27%20-%20From%20Aquarium%20to%20Wild%20Habitat.md). Local only; not deployed.
+
+**Local underwater art correction:** Long ochre kelp ribbons replace the rejected paired leaves. Cream sand, blue-grey/mauve rock shoulders and broad painted light bands retain distinct local colours; distance haze no longer stacks with a second teal wash. Dive keeps the animal in its habitat composition. Reference fidelity remains subject to review. [Evidence](docs/tutorials/2026-11-30%20-%20Progress%20Log.md#reference-correction-separate-pigments-not-a-green-wash).
+
+**Local motion/material refinement (December 1):** Irregular rounded rock shapes, sparse painted strokes, flexible current-driven kelp and a connected otter travel layer refine the same scene without additional objects. [Actual screenshots and verification limits](docs/tutorials/2026-12-01%20-%20Progress%20Log.md). Not deployed.
+
+
+**December 1 local refinement:** Connected shelf/reef/sand morphology replaces the single trench in the same seeded habitat. Directional material strokes, folded current-driven kelp, distributed swimming articulation and stone-sized held clams are under visual review. [Actual video and limits](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#second-pass--directed-brushwork-leaf-recovery-and-visible-articulation). Not deployed.
+
+
+**December 1 procedural workflow:** Keep/restore one coast; alter its shape; inspect connected sand, reef, channel and shelter zones with light/food/flow and real agent-path overlays. Paired twelve-day trials hold light, population, tide and forcing constant, then export actual before/after captures as a birthday postcard. Sand prey is now clam and rocky prey is urchin, including held food. Full simulation reload persistence and scientific calibration remain future work. [Evidence and limitations](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#a-kept-coast--shape-ecology-and-a-birthday-postcard). Local only.
+
+**December 1 pigment/depth refinement:** Habitat sampling now ties initial sand/rock colour and vegetation suitability to depth, light, slope and substrate. More distinct pigments, ribbon folds and front-biased otter framing refine the existing bay. [Actual screenshots and limits](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#depth-led-pigments-and-readable-coastal-zones). Local only.
+
+**December 1 persistent visual grammar:** Seeded fractured rock masses, continuous marine ribbons and shared pigment families replace the rounded/forked forms. Time changes preserve coast identity. [Same-camera light comparison and remaining visual limits](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#a-visual-grammar-that-survives-parameter-changes). Local only.
+
+
+**December 1 four-community implementation:** Bay → Habitat now shows golden sand meadows, rock/kelp passages, a wine-kelp channel and green sheltered grass beds in the same generated coast. Bounded clustered planting, actual rock-surface roots, broader shallows and sightline-tested cameras address the earlier blocked/sparse views. [Four actual screenshots and a fixed-camera light comparison](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#four-connected-communities--implementation-after-the-audit). Local only; exact reference fidelity remains under review.
+
+
+**Structural correction:** The previous four-view compositions were rejected as too similar. Birthday Bay now generates distinct shallow-platform, reef-terrace, forest-bowl and meadow-ridge provinces before planting, with boundary-contained vegetation and shared ecology fields. [Actual four-view and January/July evidence](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#structural-provinces--four-environments-rather-than-four-viewpoints). Local only; final art approval remains open.
+
+
+**Local kelp correction:** Continuous curling ribbons replace detached crowns and woody-looking stems. Short reef blade widths scale with length; rooted flow deformation and four-province boundaries remain. [Actual before/after](docs/tutorials/2026-12-01%20-%20Progress%20Log.md).
+
+
+**Local otter contact/face correction:** Animated-body clearance now applies to the active ecology and rendered movement. Open dot eyes and closed curved lids no longer overlap during clip fades. [Evidence and regression checks](docs/tutorials/2026-12-01%20-%20Progress%20Log.md). Not deployed.
+
+
+**December 1 coast expansion (local):** Overview and Shelf break expose a longer continuous seabed and inland relief. Seeded crab/clam/urchin/fish populations use habitat suitability and simple behavior; seasonal tree structure, terrain/crown snow and clearer default visibility respond to shared environmental controls. Full food-web calibration and reference-level art fidelity remain open. [Actual screenshots and checks](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#expanded-coast-living-populations-and-visible-seasons). Not deployed.
+
+
+**Focused local update (December 1):** The reef has new irregular masses and stronger sand/rock separation. Live feeding now checks actual paw reach and deformed skin clearance. `motion-review.html` runs and records one complete live cycle for visual review. Reference fidelity and general collision robustness remain open; this pass has not been published. [Evidence](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#one-reef-and-an-actual-feeding-cycle-review).
+
+
+**Tool-use follow-up (December 1, local):** The same reef has refined fracture planes and quieter directed pigment marks. Tool and meal now remain separate through collection, ascent, shell cracking, eating, grooming and sleep. The development motion review records the full sequence; it is an authored ecological illustration, not a biomechanics or rigid-body simulation. [Progress and evidence](docs/tutorials/2026-12-01%20-%20Progress%20Log.md#separate-tool-and-shell-ownership-and-a-quieter-reef).

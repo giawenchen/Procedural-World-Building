@@ -6,6 +6,25 @@ tags: [planning, world-building]
 
 My next goal is to understand each change before adding another feature. These are plans, not completed work.
 
+## November 18 — shared coastal lighting and shaders
+
+- [x] Connect solar hour, month, illustrative weather and wind to the birthday bay's lighting, haze, reflections and wet surfaces.
+- [x] Capture matched afternoon/evening views, inspect mist and underwater views, and record the experiment in Obsidian.
+- [x] Pass the build and three solar/weather model tests; inspect the rendered scene for shader errors.
+- [ ] Review reference fidelity and underwater readability before expanding the scene.
+- [ ] Connect depth-dependent light to kelp growth, prey availability and foraging through an explicit, testable ecological model.
+
+[Shader tutorial and screenshots](../tutorials/26%20-%20Coastal%20Light%20-%20Shaders%20Weather%20and%20Time.md). Local preview only; no new push or deployment.
+
+## November 17 — one procedural shore before expansion
+
+- [x] Add a separate small shore with recursive branches, instanced foliage, clustered grass, depth-colored water and the existing otter rig.
+- [x] Preserve terrain and placement across seasonal comparisons; connect wind to foliage, water and bounded otter drift.
+- [x] Save actual season/tide screenshots and English learning notes in Obsidian; pass build, targeted lint and seven focused tests.
+- [ ] Owner approval of reference fidelity before extending the scene.
+- [ ] Review the character silhouette and natural motion separately; do not infer approval from rig tests.
+- [ ] Measure frame rate on target devices before increasing vegetation density.
+
 ## October 20 — observable rules, local review
 
 - [x] Add eleven interactive A/B studies with matched cameras, repeatable starting conditions, reset and applied values.
@@ -318,3 +337,176 @@ The new viewpoint does not complete the future-course topics. Existing instancin
 - [ ] Explore ant stigmergy, crowd motion, behavior trees, hearing and occlusion if a clear course question motivates them.
 
 See [Session 8 learning tutorial](../tutorials/22%20-%20Session%208%20-%20Agents,%20Flocking%20and%20Ecosystems.md) and [November 3 progress log](../tutorials/2026-11-03%20-%20Progress%20Log.md). Implementation is recorded; personal parameter observations remain open.
+
+
+### Session 8 visual correction — local preview
+
+- [x] Reuse the original Living coast renderer for Agents, including terrain, trees, ocean, reefs and path.
+- [x] Place new resources in actual land habitat; apply real shoreline conditions to seed establishment.
+- [x] Restore whole-world orbit and an inspectable bird follow view.
+- [ ] Owner review of the corrected scene before publishing it.
+
+
+### November 4 — current coastal agent scope
+
+The completed bird items above describe a retired experiment, not currently available features. Perception/flocking comparisons are deferred pending the replacement design.
+
+- [x] Remove the active birds, bird inspector and bird controls while retaining the original coast.
+- [x] Record the sea otter as lead character and the supplied painterly coastal reference.
+- [x] Implement eight sea otters with feeding, resting companions and mother/pup care.
+- [x] Implement and test shore/rock clearance, swept movement, body capsules, dive limits and explicit prey handling.
+- [x] Add the simplified kelp/urchin feedback model and document its limits.
+- [x] Add and inspect the rounded otters, painted palette and local water shader.
+- [x] Replace magnetic pursuit with local approach, paw contact, sleeping, interruption, rolling and renewed rest; verify the social sequence.
+- [ ] Record matched calm/current visual trials and review longer interactions.
+- [ ] Explore supporting seals, sea lions or gulls only after the otter study is stable.
+
+
+### 2026-11-04 — Visible foraging
+
+- [x] Follow a forager underwater and back to the surface.
+- [x] Distinguish searching, collecting, clam opening, urchin handling and eating; preserve finite resources and air limits.
+- [x] Add seabed-rooted kelp, underwater cues, closed eyelids and sleep marks.
+- [x] Record progress screenshots and the learning insight in Tutorial 23.
+- [x] Fix oversized food scaling and replace the clam bounce with shared paw/shell motion, contact pauses and small bites.
+- [ ] Refine articulated paw/tool contact and test more steep-seabed camera angles; the current rig uses authored motion, not full contact physics.
+
+## November 17 — Birthday Atlas, local prototype
+
+- [x] Add a separate birthday route with 13 researched institution markers and explicit date confidence.
+- [x] Connect monthly lights, seasonal globe shading, a Sekiu observation bay, photographs, stickers, notes and PNG card export.
+- [x] Add a jointed, skinned Sekiu rig with continuous carrying and close-eyed rest.
+- [x] Store the scrapbook draft locally and credit the real animal portrait.
+- [x] November 19, local: replace the bay's otter with the Blender-authored otter playing nine hand-keyed clips (`art/otter-cove-rig/`, `app/src/OtterClipRig.ts`).
+- [x] November 20, local: deepen the bay by shore distance and place depth-banded kelp, eelgrass and stylized reef accents (`birthdayBathymetry.ts`, `BirthdayHabitat.ts`).
+- [x] November 22, local: rebuild the face from a pastel brief, clear clam clipping on eat/forage, deepen the basin again, and shift reef accents to red / grey / green.
+- [ ] Review the seven first-pass clips (swim, forage, eat, sleep, groom, look, wake) in motion with the user and rework the least natural one first.
+- [ ] Further sculpt the cream muzzle if the face still reads as a ball rather than an otter.
+- [ ] Decide whether the shore study, bay composition and Otter Cove should also use the Blender otter; they still use their earlier rigs.
+- [ ] Review the stylized anatomy and transitions with the user; deepen species-specific handling rather than adding more animals immediately.
+- [ ] Replace the bounded meal sequence with needs-driven choice, obstacle-aware routes and multiple validated prey-handling behaviors.
+- [ ] Add additional animals only after verifying dates, individual facts and content rights.
+- [ ] Consider refreshed institution data and actual weather after deciding which variables should affect the experience.
+- [ ] Public release and any connection for delivering cards to an institution; neither is implemented or implied.
+
+## Waterline composition checkpoint — November 17
+
+- [x] Isolate a fixed-camera palette and silhouette study at `?baystudy=1`; save a real screenshot.
+- [ ] Review the single frame against the selected underwater reference before expanding it.
+- [ ] Refine character shape, perspective and material treatment after the composition is accepted.
+
+- [x] Add perspective, limited parallax, lit rock volumes and approximate screen-space refraction to the waterline study; retain the original worlds.
+
+
+## Forest-coast birthday journey — November 17
+
+- [x] Apply one restrained palette to the globe, exploration controls and birthday-card surfaces.
+- [x] Replace fragmented tree foliage with seeded conifers using open trunks and radial branch shelves.
+- [x] Add planar water reflections with a separate clear underwater presentation.
+- [x] Preserve existing discovery, note and birthday-card flow.
+- [ ] Review the resulting art against the forest-coast reference with the owner before deployment.
+- [ ] Profile reflections on a lower-power device before enabling them in a separately developed mobile experience.
+
+## Native habitat feedback — November 30
+
+- [x] Separate the real aquarium resident from an illustrative wild-habitat simulation.
+- [x] Link seeded substrate/depth, underwater light, kelp, finite prey and arrival-based foraging.
+- [x] Expose turbidity, population, current direction and optional observation layers.
+- [x] Add same-seed, same-duration clear/turbid comparisons and reset.
+- [x] Embed the official Seattle stream with a persistent fallback link; playback verified locally.
+- [ ] Calibrate or explicitly redesign distinct regional habitat models using cited local ecology.
+- [x] Replace detailed aquarium images and three zoo placeholders with ten simplified painted identities shared by map and cards.
+- [x] Extend the accepted Seattle v3 direction into quieter v4 paintings for all ten visible institutions; verify shared map/card/collection coverage.
+- [ ] Review the unified v4 set with the user. These paintings are not finished 3D architecture.
+
+### Regional world-building gaps identified in the code audit
+
+The subsequent local implementation connects illustrative regional coast generation to the existing ecology. See [the historical audit and implementation checkpoint](Native%20Habitat%20-%20Procedural%20Map%20Audit.md). Regional calibration and surveyed geography remain future work.
+
+- [x] Route the first supported sea-otter resident through its recorded species to an illustrative Washington/California profile; other species retain biography-only entries. Do not infer native habitat from institution coordinates.
+- [ ] Add resident selection and researched regional profiles beyond the two initial sea-otter scenarios.
+- [x] Carry month/profile into the bay and preserve the mounted experiment across Atlas/Postcard navigation. Reload persistence is not implemented.
+- [x] Generate shore, seabed and substrate from profile, exposure and seed; constrain kelp roots by depth, rock substrate, spacing and obstacles, with light/grazing controlling growth.
+- [x] Replace uniform local current with a shore/rock-aware approximation shared by water, kelp and agents; not a fluid solver.
+- [x] Couple atlas monthly sun direction to a representative 45° N location; local bay sun uses the selected regional latitude, month and solar time.
+- [ ] Evaluate geography-specific regional vegetation and atmospheric calibration against field references.
+- [x] Capture same-seed, same-camera sheltered/exposed initial states and attach region/date/seed to new photo records and the postcard footer.
+- [ ] Record matched-duration sheltered/exposed ecological outcomes beyond the initial-state comparison.
+
+- [x] Unify coastal discovery materials and held clam; replace broad kelp walls with separate blades and deepen the seeded underwater channel (2026-11-30).
+- [ ] Visually compare the refined underwater palette at noon/sunset and across turbidity levels; review every regional seed before claiming uniform art quality.
+
+- [x] Replace rejected paired kelp leaves with long twisting ochre ribbons; separate warm sand, cool layered rocks and distance fog, and keep the otter in the Dive composition (2026-11-30).
+
+- [x] Refine existing rock contours and shader brush patches; give kelp delayed bending/shadows and otter travel bounded pitch, smooth banking and forward ascent (2026-12-01).
+- [ ] Review a fixed-camera full swimming cycle against the supplied reference; visual fidelity remains subject to review.
+
+
+### December 1 motion/material follow-up
+- Implemented locally: connected shelf/reef/sand bed, directional paint strokes, cupped kelp recovery, distributed swimming cycle, corrected held-clam scale.
+- Pending review: match the reference's intentional hand-drawn edge quality; source character/crab silhouette refinement. Patch-specific carried prey is now implemented; biological diet calibration remains pending.
+- Evidence and checks: December 1 progress log and actual canvas recording. Not published.
+
+
+### December 1 — connected habitat workflow
+- [x] Same-seed kept/restore controls and explicit new coast generation.
+- [x] Bay opening, shelf and rockiness feed the shared terrain/substrate/current/planting rules.
+- [x] Connected zone viewpoints, light/food/current layers and actual agent travel trails.
+- [x] Paired twelve-day actual-agent trials holding population, light, tide and forcing fixed.
+- [x] Actual comparison photographs and measured model results in a downloadable birthday postcard.
+- [x] Sandy clam versus rocky grazing-urchin stock and carried models; shelter-seeking rest.
+- [ ] Persist complete live simulation across reloads; currently only the finished postcard is stored.
+- [ ] Calibrate current/ecology against field observations and verify mobile workshop layout.
+
+- [x] Dec 1: depth/substrate/light-based planting and separated underwater pigments; review screenshots in the progress log.
+- [ ] Calibrate coastal scene units and species depth distributions before presenting exact metre or offshore-distance labels.
+
+- [x] Preserve the Birthday Bay reference grammar in STYLE-GUIDE/AGENTS and shared form/pigment rules; verify the same coast at noon and 15:30.
+- [ ] Art review: reduce remaining regularity in fractured rock silhouettes across seeds; test reference readability under additional seasons without changing pigment identity.
+
+- [x] Four-view audit follow-up: shared community/camera centres, shallow shelf, reference-flow shelter classification and bounded accepted plant coverage implemented. Baseline four views and a fixed-camera time pair verified (December 1).
+- [ ] Review four-community framing under additional seeds/seasons and refine rock/blade outlines toward the supplied reference. Tests do not replace visual review.
+
+
+- [x] Replace the rejected shared four-view template with structural bed provinces, distinct planting footprints and exclusion boundaries; verify all four baseline views and the same meadow in January/July.
+- [ ] Refine regular rock outlines, angular upper blades and steep transition banks; inspect additional generated seeds visually before declaring reference fidelity.
+
+
+### December 1 — kelp silhouette correction
+
+Implemented locally: continuous ribbons, unequal basal blades, length-scaled reef widths, softer pigment folds and reduced flow flutter. Geometry/build/lint checks pass; actual channel/reef and current-setting captures are in the progress log. Remaining review: a continuous flow cycle for tip overlap. No deployment.
+
+
+### December 1 — active bay body contacts
+
+Implemented: predictive depth-aware avoidance, swept body translation/rotation, overlap recovery, a constrained backward/side paddle and matching render clearance. Keep longer crowded-raft motion review open; this is conservative collision geometry, not deformable-body contact.
+
+
+### December 1 — coast scale and environmental expression
+
+- [x] Expand connected offshore terrain and inland relief; expose overview and shelf-break views.
+- [x] Reduce default haze; distinguish top-down relief visibility from grazing water reflection.
+- [x] Seed clustered benthic populations and fish schools using shared habitat/clearance fields, with current-sensitive behavior and prey-stock visibility.
+- [x] Add seasonal broadleaf/conifer differences, upward-surface snow and an explicit winter snow scenario.
+- [x] Check actual spring/summer/autumn/winter/night views and rerun affected habitat/fauna/ecology tests after expansion.
+- [ ] Refine regular rock silhouettes, angular snow coverage and mechanical water marks against the paintings.
+- [ ] Calibrate physical scale, population density and crab/fish trophic interactions; this remains a simplified educational world.
+- [ ] Review performance and camera framing across additional seeds and mobile devices.
+
+
+## December 1 — focused reef acceptance
+
+- [x] Refine the existing reef masses and terrain material separation; capture noon and afternoon.
+- [x] Add live paw-contact pickup, a carried-food transition and deformed-skin floor clearance.
+- [x] Verify an actual one-animal feeding cycle in the local renderer.
+- [ ] Owner approval of the painterly reference match.
+- [ ] Repeat contact review at more meal patches and under multi-animal crowding before expansion.
+
+
+### December 1 — focused reef and tool-use follow-up
+
+- [x] Separate tool and shell ownership; retain both props through ascent.
+- [x] Author shell placement, three impacts, opening, eating, grooming, retrieval and sleeping beats.
+- [x] Refine the existing reef crowns, face-aligned paint and continuous rooted ribbons; no territory expansion.
+- [ ] Owner visual review of this same reef and the recorded handling sequence.
+- [ ] Repeat the handling performance on a second reachable patch and broader multi-animal contacts.

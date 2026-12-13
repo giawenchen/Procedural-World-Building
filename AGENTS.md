@@ -16,3 +16,5 @@ These instructions apply to work throughout this course repository.
 - Run checks appropriate to the changes. Commit/push when the user authorizes it; documentation and screenshots are included in that commit.
 
 - Keep the desktop research studio and mobile Pocket Island as independent experiences. Phone gestures affect only that visitor's island; do not synchronize them with the desktop world. Desktop may provide a QR invitation.
+
+- Birthday Bay visual changes must follow the latest sea-otter habitat visual grammar in `STYLE-GUIDE.md` (December 1). Preserve that grammar when varying procedural parameters; changing colours alone is insufficient when silhouettes are wrong. Verify actual renderer images at more than one parameter setting before claiming visual completion.

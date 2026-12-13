@@ -1,0 +1,4501 @@
+{
+  "complete": true,
+  "readings": [
+    {
+      "seconds": 0.1,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.4660809097207958
+      ],
+      "pawGap": 3.39515776100373e-8,
+      "floorGap": 3.7560203687157974,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.15000000000000002,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.45499225112069913
+      ],
+      "pawGap": 6.087863359822954e-8,
+      "floorGap": 3.74938229638514,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.25,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.4260072996613541
+      ],
+      "pawGap": 7.990803643148037e-8,
+      "floorGap": 3.7234718943896934,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.3,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.4071581070125044
+      ],
+      "pawGap": 4.802370120312861e-8,
+      "floorGap": 3.705557348949738,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.39999999999999997,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.3632067134587436
+      ],
+      "pawGap": 5.117376799529179e-8,
+      "floorGap": 3.626162795482754,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.49999999999999994,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.31310433809779037
+      ],
+      "pawGap": 7.053473705115853e-8,
+      "floorGap": 3.4758385967362053,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.6,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.2578192545560219
+      ],
+      "pawGap": 7.677167261316337e-8,
+      "floorGap": 3.349586114829749,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.7000000000000001,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.20028797177409585
+      ],
+      "pawGap": 7.135629118308614e-8,
+      "floorGap": 3.2620316525990116,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.7500000000000001,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.16905888602192504
+      ],
+      "pawGap": 5.2536131979336536e-8,
+      "floorGap": 3.241019553959382,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.8500000000000002,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.11233194729038776
+      ],
+      "pawGap": null,
+      "floorGap": 3.2498903161526083,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 0.9000000000000002,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.07602773459776699
+      ],
+      "pawGap": null,
+      "floorGap": 3.264810876632644,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 1.0000000000000002,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        0.01271673140470924
+      ],
+      "pawGap": null,
+      "floorGap": 3.2949143722583245,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 1.1000000000000003,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.05552775742818622
+      ],
+      "pawGap": null,
+      "floorGap": 3.3037150349880875,
+      "turning": "over",
+      "clip": "roll"
+    },
+    {
+      "seconds": 1.1500000000000004,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.10007004601729133
+      ],
+      "pawGap": null,
+      "floorGap": 3.2283306230678064,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.2500000000000004,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.15896148162516796
+      ],
+      "pawGap": null,
+      "floorGap": 3.0750534890159593,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.3500000000000005,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.2246563634996081
+      ],
+      "pawGap": null,
+      "floorGap": 2.9638217458879246,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.4500000000000006,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.2949250702052851
+      ],
+      "pawGap": null,
+      "floorGap": 2.9169243132818687,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.5500000000000007,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.3618488526267126
+      ],
+      "pawGap": null,
+      "floorGap": 2.9111642008264482,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.6500000000000008,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.43304952650481954
+      ],
+      "pawGap": null,
+      "floorGap": 2.877238709663545,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.7500000000000009,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.5026311374369417
+      ],
+      "pawGap": null,
+      "floorGap": 2.8401160656088096,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.850000000000001,
+      "phase": "swim",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.025,
+        -0.5710523127285522
+      ],
+      "pawGap": null,
+      "floorGap": 2.830557016258876,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 1.950000000000001,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        0.011304732587258835,
+        -0.6394082724603951
+      ],
+      "pawGap": null,
+      "floorGap": 2.8319064181270477,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.0500000000000007,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.02735335447453443,
+        -0.7083647832851889
+      ],
+      "pawGap": null,
+      "floorGap": 2.746931345530803,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.1500000000000004,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.07055799529801147,
+        -0.7806963601529563
+      ],
+      "pawGap": null,
+      "floorGap": 2.558976170598412,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.2,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.09366166614557518,
+        -0.8191624189823348
+      ],
+      "pawGap": null,
+      "floorGap": 2.451418924799742,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.3,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.1330899413465429,
+        -0.8847625749198
+      ],
+      "pawGap": null,
+      "floorGap": 2.374381132749832,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.3999999999999995,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.17587082429274645,
+        -0.9559654715839453
+      ],
+      "pawGap": null,
+      "floorGap": 2.333708518513194,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.499999999999999,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.21774465323262332,
+        -1.0256820395370374
+      ],
+      "pawGap": null,
+      "floorGap": 2.3025947533737128,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.549999999999999,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.23888726467426957,
+        -1.0608897906271055
+      ],
+      "pawGap": null,
+      "floorGap": 2.28905370280683,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.5999999999999988,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.2599302184150459,
+        -1.0959355078128183
+      ],
+      "pawGap": null,
+      "floorGap": 2.2785399734407976,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.6999999999999984,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.3003324508967281,
+        -1.1632322252825507
+      ],
+      "pawGap": null,
+      "floorGap": 2.256201915130064,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.799999999999998,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.34378134739757427,
+        -1.2356139232075032
+      ],
+      "pawGap": null,
+      "floorGap": 2.1950807978536755,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.849999999999998,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.3648983167443638,
+        -1.270795950022116
+      ],
+      "pawGap": null,
+      "floorGap": 2.141218257999859,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.8999999999999977,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.385933547234588,
+        -1.305843498428839
+      ],
+      "pawGap": null,
+      "floorGap": 2.0794064803558374,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 2.9999999999999973,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.4279473544922929,
+        -1.3758484015881076
+      ],
+      "pawGap": null,
+      "floorGap": 1.9769214405882884,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.099999999999997,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.46988238401278676,
+        -1.4456268770642735
+      ],
+      "pawGap": null,
+      "floorGap": 1.941982808921754,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.1999999999999966,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.5064054079015672,
+        -1.505601920312998
+      ],
+      "pawGap": null,
+      "floorGap": 1.9552683440043523,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.2499999999999964,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.5280400332019042,
+        -1.5403993984808566
+      ],
+      "pawGap": null,
+      "floorGap": 1.9407901673305945,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.399999999999996,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.5946631556205335,
+        -1.6432002219618458
+      ],
+      "pawGap": null,
+      "floorGap": 1.8872511958256946,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.4499999999999957,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.6165615238533114,
+        -1.6751284309489471
+      ],
+      "pawGap": null,
+      "floorGap": 1.88546224223938,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.5499999999999954,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.6589136052925678,
+        -1.7339078498892269
+      ],
+      "pawGap": null,
+      "floorGap": 1.8553580937189542,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.649999999999995,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.7004229122011819,
+        -1.7874439515984837
+      ],
+      "pawGap": null,
+      "floorGap": 1.8025388800698066,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.7499999999999947,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.7441891684606973,
+        -1.8396380559096097
+      ],
+      "pawGap": null,
+      "floorGap": 1.7144028913600684,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.8499999999999943,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.7845004175114434,
+        -1.8833910131774476
+      ],
+      "pawGap": null,
+      "floorGap": 1.666347490084887,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.949999999999994,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.8263304356340759,
+        -1.9248770804382904
+      ],
+      "pawGap": null,
+      "floorGap": 1.658261438850191,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 3.999999999999994,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.8477625047311153,
+        -1.9446292092527437
+      ],
+      "pawGap": null,
+      "floorGap": 1.6552068413860617,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.149999999999993,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.9106467178284063,
+        -1.9967616931033552
+      ],
+      "pawGap": null,
+      "floorGap": 1.5915019492957236,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.249999999999993,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.9517392362692058,
+        -2.0264499677117715
+      ],
+      "pawGap": null,
+      "floorGap": 1.572526574092614,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.3499999999999925,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -0.9940956340567341,
+        -2.0536958532726937
+      ],
+      "pawGap": null,
+      "floorGap": 1.5573160437980351,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.399999999999992,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.0215702153782003,
+        -2.069868905667101
+      ],
+      "pawGap": null,
+      "floorGap": 1.5159132320787911,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.499999999999992,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.0578868990165429,
+        -2.089037716900485
+      ],
+      "pawGap": null,
+      "floorGap": 1.4691634223300911,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.599999999999992,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.0983953899249932,
+        -2.1080901398774285
+      ],
+      "pawGap": null,
+      "floorGap": 1.4319621951980526,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.699999999999991,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.1403928070832565,
+        -2.125472832134675
+      ],
+      "pawGap": null,
+      "floorGap": 1.3637330751531431,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.799999999999991,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.1820210583043769,
+        -2.14054957058383
+      ],
+      "pawGap": null,
+      "floorGap": 1.3222716265752594,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.899999999999991,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.225549786138059,
+        -2.154230256762819
+      ],
+      "pawGap": null,
+      "floorGap": 1.3077813571433237,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 4.99999999999999,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.2668957816135717,
+        -2.1654431094740962
+      ],
+      "pawGap": null,
+      "floorGap": 1.2645004095674834,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.09999999999999,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.3098532105191592,
+        -2.1754983064065474
+      ],
+      "pawGap": null,
+      "floorGap": 1.2168425906469607,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.09999999999999,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.3098532105191592,
+        -2.1754983064065474
+      ],
+      "pawGap": null,
+      "floorGap": 1.2168425906469607,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.1999999999999895,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.348168608967452,
+        -2.183206864362964
+      ],
+      "pawGap": null,
+      "floorGap": 1.1887634280133812,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.299999999999989,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.3932770798447685,
+        -2.1910124730242275
+      ],
+      "pawGap": null,
+      "floorGap": 1.1740112957951987,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.399999999999989,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.435764758935537,
+        -2.1971776441614144
+      ],
+      "pawGap": null,
+      "floorGap": 1.1253524138308728,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.4999999999999885,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.476579751810677,
+        -2.202190917280583
+      ],
+      "pawGap": null,
+      "floorGap": 1.0735556899446559,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.599999999999988,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.5191795050741184,
+        -2.2066261827134745
+      ],
+      "pawGap": null,
+      "floorGap": 1.0245928434867735,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.649999999999988,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.54099073877874,
+        -2.2086327036459896
+      ],
+      "pawGap": null,
+      "floorGap": 1.0052361545103756,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.799999999999987,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.601224665644915,
+        -2.213188042510782
+      ],
+      "pawGap": null,
+      "floorGap": 0.9226335747319081,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.899999999999987,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.6436680453140438,
+        -2.2157432257140437
+      ],
+      "pawGap": null,
+      "floorGap": 0.8911340088878479,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 5.999999999999987,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.6869860985237148,
+        -2.2179031213465357
+      ],
+      "pawGap": null,
+      "floorGap": 0.8580746996580633,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.099999999999986,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.729011650636681,
+        -2.2195786674780345
+      ],
+      "pawGap": null,
+      "floorGap": 0.8057440189702159,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.199999999999986,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.7698765767199285,
+        -2.2209046497890883
+      ],
+      "pawGap": null,
+      "floorGap": 0.7658876820068024,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.299999999999986,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.8119748707562966,
+        -2.2220002258480065
+      ],
+      "pawGap": null,
+      "floorGap": 0.7364697157586466,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.349999999999985,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.8405301169728645,
+        -2.222621652323053
+      ],
+      "pawGap": null,
+      "floorGap": 0.7290315572430837,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.499999999999985,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.8953798453691082,
+        -2.2235276193980993
+      ],
+      "pawGap": null,
+      "floorGap": 0.6661036419468318,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.5999999999999845,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.9373502652987735,
+        -2.2237546030567965
+      ],
+      "pawGap": null,
+      "floorGap": 0.6128474181378909,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.699999999999984,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -1.9814204533300543,
+        -2.223785153961386
+      ],
+      "pawGap": null,
+      "floorGap": 0.5650350962733945,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.749999999999984,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.007927197342949,
+        -2.2237879175373023
+      ],
+      "pawGap": null,
+      "floorGap": 0.5338505436619823,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.8999999999999835,
+      "phase": "dive",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.0637364944671686,
+        -2.2237883205624787
+      ],
+      "pawGap": null,
+      "floorGap": 0.4640134733428445,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 6.999999999999983,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.1057160871987195,
+        -2.2237883394423927
+      ],
+      "pawGap": 0.448430348393676,
+      "floorGap": 0.3593147068896352,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.049999999999983,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.134294682128297,
+        -2.22463014062003
+      ],
+      "pawGap": 0.27672053552536374,
+      "floorGap": 0.2252387950550454,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.149999999999983,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.170364682653467,
+        -2.2278239577110734
+      ],
+      "pawGap": 0.1889076285081089,
+      "floorGap": 0.1709303167132461,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.299999999999982,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.231450724545207,
+        -2.236909451781648
+      ],
+      "pawGap": 0.08260350668310718,
+      "floorGap": 0.08262352565431019,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.399999999999982,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.2743743835860504,
+        -2.245146448620677
+      ],
+      "pawGap": 0.02744288875489775,
+      "floorGap": 0.03198240554665466,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.499999999999981,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.3024618333464173,
+        -2.25442793969003
+      ],
+      "pawGap": 0.010419104329676793,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.549999999999981,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.2896436518617795,
+        -2.260356677778971
+      ],
+      "pawGap": 0.005955389833273654,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.649999999999981,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.295622186757979,
+        -2.2684200160942227
+      ],
+      "pawGap": 0.003304562981238434,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.699999999999981,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.2953979962595366,
+        -2.273497838800881
+      ],
+      "pawGap": 0.0024137304575033076,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.79999999999998,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.277230132506424,
+        -2.2829825951644276
+      ],
+      "pawGap": 0.003949949345093034,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.89999999999998,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.2743234573934825,
+        -2.2919101166924896
+      ],
+      "pawGap": 0.005543238184378066,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 7.99999999999998,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.27070441043107,
+        -2.3025154879033987
+      ],
+      "pawGap": 0.020790381495183113,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 8.09999999999998,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.2703156223207888,
+        -2.3095637958026423
+      ],
+      "pawGap": 0.009958882784399967,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 8.199999999999982,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.270881112811824,
+        -2.317352117228558
+      ],
+      "pawGap": 0.010899045272094014,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 8.299999999999983,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.272998443752273,
+        -2.3249867912432363
+      ],
+      "pawGap": 0.01026572916567059,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 8.399999999999984,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.276747881358627,
+        -2.3319422369166256
+      ],
+      "pawGap": 0.011659621656582632,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 8.499999999999986,
+      "phase": "forage",
+      "cargo": 0,
+      "meals": 0,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.2809371599070283,
+        -2.337730142318396
+      ],
+      "pawGap": 0.010108617660775065,
+      "floorGap": 0.025,
+      "turning": null,
+      "clip": "forage"
+    },
+    {
+      "seconds": 8.599999999999987,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.0767217034629244,
+        -2.265996224752128,
+        -2.3480564721557498
+      ],
+      "pawGap": 1.6363999775640845e-8,
+      "floorGap": 0.11376458243426724,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 8.699999999999989,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.076718294290905,
+        -2.230277943467628,
+        -2.3680388510828725
+      ],
+      "pawGap": 3.842776814515209e-8,
+      "floorGap": 0.30476149100378214,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 8.79999999999999,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.076690024105951,
+        -2.188628912900726,
+        -2.4011426685687742
+      ],
+      "pawGap": 3.3950425249505356e-8,
+      "floorGap": 0.376718776907627,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 8.899999999999991,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.076593148662945,
+        -2.1480342970675803,
+        -2.441818802460956
+      ],
+      "pawGap": 3.227064428836098e-8,
+      "floorGap": 0.2825057930766315,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 8.949999999999992,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.076489217525713,
+        -2.125533323848153,
+        -2.467128687950913
+      ],
+      "pawGap": 7.393219028307557e-8,
+      "floorGap": 0.2736249446778194,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.049999999999994,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.0761378759780835,
+        -2.082945074183818,
+        -2.5194806766407076
+      ],
+      "pawGap": 4.815947948806487e-8,
+      "floorGap": 0.3941187659833312,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.099999999999994,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.07586483796386,
+        -2.0619040620081694,
+        -2.5471410484863304
+      ],
+      "pawGap": 5.55714090971065e-8,
+      "floorGap": 0.4706355372760189,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.199999999999996,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.0750619852289853,
+        -2.0198879888376116,
+        -2.6051524140453606
+      ],
+      "pawGap": 5.1705848855009415e-8,
+      "floorGap": 0.5364890907887037,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.249999999999996,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.0745070493751023,
+        -1.998886868232307,
+        -2.6352935538049236
+      ],
+      "pawGap": 5.6322619526427154e-8,
+      "floorGap": 0.5552143779708762,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.349999999999998,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.0839283323589046,
+        -1.956886429053456,
+        -2.649291348681665
+      ],
+      "pawGap": 1.0445332692571988e-7,
+      "floorGap": 0.5860483060718238,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.399999999999999,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.089787375104434,
+        -1.9358863984343477,
+        -2.651465647397165
+      ],
+      "pawGap": 1.015167168216985e-7,
+      "floorGap": 0.603078892425962,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.45,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.095783490217392,
+        -1.9148863892120498,
+        -2.653108778759963
+      ],
+      "pawGap": 5.1012116644850846e-8,
+      "floorGap": 0.6095309881680113,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.55,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1078187579934267,
+        -1.8728863855977191,
+        -2.656052148763348
+      ],
+      "pawGap": 1.1039427356171878e-7,
+      "floorGap": 0.5724726407962639,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.55,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1078187579934267,
+        -1.8728863855977191,
+        -2.656052148763348
+      ],
+      "pawGap": 1.1039427356171878e-7,
+      "floorGap": 0.5724726407962639,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.650000000000002,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1196835050933505,
+        -1.8308863852698345,
+        -2.658929649478174
+      ],
+      "pawGap": 1.0465759864498829e-7,
+      "floorGap": 0.560272665107862,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.750000000000004,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1312115477970717,
+        -1.7888863852400898,
+        -2.6617783852236436
+      ],
+      "pawGap": 5.20467964714523e-8,
+      "floorGap": 0.5273598619343258,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.800000000000004,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1368049838528593,
+        -1.767886385238016,
+        -2.6631819533943033
+      ],
+      "pawGap": 1.0630082533240333e-7,
+      "floorGap": 0.5516908832489471,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 9.950000000000006,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1527042896268807,
+        -1.704886385237147,
+        -2.6672493869315774
+      ],
+      "pawGap": 8.55443548106932e-8,
+      "floorGap": 0.7381197302861731,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.050000000000008,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1632402449484665,
+        -1.6592248988127076,
+        -2.6700076549099316
+      ],
+      "pawGap": 6.930828656252327e-8,
+      "floorGap": 0.8981464080002395,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.15000000000001,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.171336564894922,
+        -1.620554222682703,
+        -2.6721637204943542
+      ],
+      "pawGap": 1.091806420486792e-7,
+      "floorGap": 0.9255741636825148,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.25000000000001,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1790372376450713,
+        -1.5793957172077504,
+        -2.6742428445163298
+      ],
+      "pawGap": 7.687292896864546e-8,
+      "floorGap": 0.9593189715349539,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.350000000000012,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.185761602382203,
+        -1.5377788839545563,
+        -2.676080928393075
+      ],
+      "pawGap": 5.4837418433086686e-8,
+      "floorGap": 0.9517400389809603,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.450000000000014,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.176791510060265,
+        -1.4956491209379146,
+        -2.7303020851665765
+      ],
+      "pawGap": 1.1038775462185517e-7,
+      "floorGap": 0.9315618350122881,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.600000000000016,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.154937826292969,
+        -1.432377569329012,
+        -2.831148230578886
+      ],
+      "pawGap": 7.420239862706456e-8,
+      "floorGap": 0.9302216297732704,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.650000000000016,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.1466410882132942,
+        -1.4110343270425838,
+        -2.8654548955073045
+      ],
+      "pawGap": 1.0383882859174718e-7,
+      "floorGap": 0.9501420120545623,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.750000000000018,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.129546769785811,
+        -1.3701360448693032,
+        -2.9309823894298446
+      ],
+      "pawGap": 5.0449176130567714e-8,
+      "floorGap": 1.1005184722180477,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.85000000000002,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.109663938179962,
+        -1.326999751801264,
+        -2.9996213131209726
+      ],
+      "pawGap": 7.448550492076747e-8,
+      "floorGap": 1.2979034783520365,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 10.95000000000002,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.0887394404153956,
+        -1.285381770151952,
+        -3.06531675227065
+      ],
+      "pawGap": 5.842120464741021e-8,
+      "floorGap": 1.3639024981159535,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.050000000000022,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.0666307712036494,
+        -1.24480394770152,
+        -3.128795692904933
+      ],
+      "pawGap": 7.472074837142937e-8,
+      "floorGap": 1.4102865337704076,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.150000000000023,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.042447521912584,
+        -1.2037043470621447,
+        -3.1924279651922367
+      ],
+      "pawGap": 4.791475439788188e-8,
+      "floorGap": 1.424559322672534,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.200000000000024,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.027076934791318,
+        -1.1788749088100532,
+        -3.2305664388550137
+      ],
+      "pawGap": 9.930127551977513e-8,
+      "floorGap": 1.38119250770208,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.300000000000026,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        3.000393406159476,
+        -1.13841739588293,
+        -3.292010264908814
+      ],
+      "pawGap": 7.99672667246475e-8,
+      "floorGap": 1.3811628505314895,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.400000000000027,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.9704753561120727,
+        -1.0959345574360875,
+        -3.3556499357210168
+      ],
+      "pawGap": 1.0993404150070191e-7,
+      "floorGap": 1.3830083657612275,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.500000000000028,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.9390604325660012,
+        -1.0541107196475483,
+        -3.417319062548816
+      ],
+      "pawGap": 4.371754218733083e-8,
+      "floorGap": 1.4968500081958254,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.60000000000003,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.905748115840532,
+        -1.0123858705699835,
+        -3.4777724672591086
+      ],
+      "pawGap": 1.0693490975140533e-7,
+      "floorGap": 1.6805537118260205,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.700000000000031,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.8711404902165225,
+        -0.9714165257799595,
+        -3.536019283865688
+      ],
+      "pawGap": 5.2965091077574094e-8,
+      "floorGap": 1.7957664098570183,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.850000000000033,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.815061001674651,
+        -0.9093117538403545,
+        -3.622005002470184
+      ],
+      "pawGap": 4.53861846865481e-8,
+      "floorGap": 1.8603006485188764,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 11.900000000000034,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.7934904626124104,
+        -0.8866168922221717,
+        -3.6526864715825567
+      ],
+      "pawGap": 4.2552050055883534e-8,
+      "floorGap": 1.8658133696919161,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.000000000000036,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.7515293962376366,
+        -0.8439526553356724,
+        -3.7090512829008215
+      ],
+      "pawGap": 9.47549419353369e-8,
+      "floorGap": 1.8348525412600272,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.050000000000036,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.7289383370893443,
+        -0.8215863761091973,
+        -3.7377888653519373
+      ],
+      "pawGap": 1.111249353102405e-7,
+      "floorGap": 1.8314564517976994,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.150000000000038,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.6878024560082876,
+        -0.781749224209558,
+        -3.787017240416625
+      ],
+      "pawGap": 5.572198792303673e-8,
+      "floorGap": 1.8135746839006215,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.250000000000039,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.6430186915832254,
+        -0.7390814486585847,
+        -3.8370130717256345
+      ],
+      "pawGap": 9.464759165266742e-8,
+      "floorGap": 1.8861373886030883,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.35000000000004,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.5983480994610324,
+        -0.6969040809914817,
+        -3.8832632714759105
+      ],
+      "pawGap": 8.708051298100202e-8,
+      "floorGap": 2.0586037522185547,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.450000000000042,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.5548199171687656,
+        -0.6558397454171635,
+        -3.925064534074399
+      ],
+      "pawGap": 5.964293383611269e-8,
+      "floorGap": 2.1801559365581227,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.550000000000043,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.50967607877916,
+        -0.6129728721214059,
+        -3.9652706206431922
+      ],
+      "pawGap": 7.095167480487311e-8,
+      "floorGap": 2.213153807589284,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.650000000000045,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.4674608559323743,
+        -0.5723388657173397,
+        -4.000043651984301
+      ],
+      "pawGap": 6.529837028494843e-8,
+      "floorGap": 2.2455810186820635,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.750000000000046,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.4241471107398134,
+        -0.5298020994057671,
+        -4.033030446064109
+      ],
+      "pawGap": 6.798597672397955e-8,
+      "floorGap": 2.251859828724564,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.850000000000048,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.3816857668888365,
+        -0.4869694569523024,
+        -4.062849094266198
+      ],
+      "pawGap": 1.1912244505623572e-7,
+      "floorGap": 2.2273028861667856,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 12.900000000000048,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.361328003415267,
+        -0.4659114059569101,
+        -4.076243413400523
+      ],
+      "pawGap": 8.679408217721352e-8,
+      "floorGap": 2.238658907643803,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.00000000000005,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.321863849508862,
+        -0.4238886550656138,
+        -4.100575163653373
+      ],
+      "pawGap": 8.964074031239262e-8,
+      "floorGap": 2.2272408088863327,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.100000000000051,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.284143156746309,
+        -0.38188659115131984,
+        -4.121829648549271
+      ],
+      "pawGap": 7.392315408976266e-8,
+      "floorGap": 2.310579137075175,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.150000000000052,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.2659938826053425,
+        -0.36088644725728863,
+        -4.131356718076668
+      ],
+      "pawGap": 4.155874394203641e-8,
+      "floorGap": 2.3862580353644494,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.200000000000053,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.248350500785687,
+        -0.3398864039172393,
+        -4.14017887896195
+      ],
+      "pawGap": 8.386106227419906e-8,
+      "floorGap": 2.474089940489385,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.300000000000054,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.214672402415792,
+        -0.2978863869317467,
+        -4.155799359926779
+      ],
+      "pawGap": 5.021895953213272e-8,
+      "floorGap": 2.552111286399672,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.350000000000055,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.1946108484523768,
+        -0.27154167981823574,
+        -4.164387741279457
+      ],
+      "pawGap": 5.1192072100198845e-8,
+      "floorGap": 2.573256038300875,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.450000000000056,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.1703794639263867,
+        -0.23758756021508037,
+        -4.173824272634027
+      ],
+      "pawGap": 8.86530554601755e-8,
+      "floorGap": 2.5962638659414576,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.600000000000058,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.128969312474981,
+        -0.1734855660040235,
+        -4.1879346076445
+      ],
+      "pawGap": 4.1074527994155046e-8,
+      "floorGap": 2.654221966521813,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.70000000000006,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.1051172075866,
+        -0.13129395233284832,
+        -4.19476127885562
+      ],
+      "pawGap": 9.84033300148544e-8,
+      "floorGap": 2.6329792120005013,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.800000000000061,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.083680778948145,
+        -0.08821978249328224,
+        -4.199999358917748
+      ],
+      "pawGap": 7.162596973284753e-8,
+      "floorGap": 2.637713779815164,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.850000000000062,
+      "phase": "surface",
+      "cargo": 1,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.073413052865856,
+        -0.06527946606169002,
+        -4.202202443428055
+      ],
+      "pawGap": 5.278013102224275e-8,
+      "floorGap": 2.620851803365082,
+      "turning": null,
+      "clip": "swim"
+    },
+    {
+      "seconds": 13.950000000000063,
+      "phase": "eat",
+      "cargo": 0.9928571428571429,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0577879358122506,
+        -0.024966727564450862,
+        -4.205046141802621
+      ],
+      "pawGap": 3.959168766224027e-8,
+      "floorGap": 2.685438417522973,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.050000000000065,
+      "phase": "eat",
+      "cargo": 0.9785714285714286,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054744765197321,
+        0.01669807053755849,
+        -4.205577335910563
+      ],
+      "pawGap": 4.272767102605123e-8,
+      "floorGap": 2.835442283954535,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.150000000000066,
+      "phase": "eat",
+      "cargo": 0.9642857142857144,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054431380001837,
+        0.02439034357518128,
+        -4.205632038190002
+      ],
+      "pawGap": 4.746111174600339e-8,
+      "floorGap": 2.880037515959948,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.300000000000068,
+      "phase": "eat",
+      "cargo": 0.9428571428571431,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543918767720735,
+        0.02475881043357793,
+        -4.205638933591394
+      ],
+      "pawGap": 5.356211133476472e-8,
+      "floorGap": 2.8939843829336978,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.300000000000068,
+      "phase": "eat",
+      "cargo": 0.9428571428571431,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543911969908906,
+        0.02468801519717679,
+        -4.205639052249138
+      ],
+      "pawGap": 5.113239912071904e-8,
+      "floorGap": 2.896356525222794,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.45000000000007,
+      "phase": "eat",
+      "cargo": 0.9214285714285717,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543905550714454,
+        0.025103434695649577,
+        -4.205639164298008
+      ],
+      "pawGap": 6.42823288544928e-8,
+      "floorGap": 2.96885784495647,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.550000000000072,
+      "phase": "eat",
+      "cargo": 0.9071428571428575,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390530549059,
+        0.02505039190817237,
+        -4.20563916857846
+      ],
+      "pawGap": 3.329668739588155e-8,
+      "floorGap": 2.993541481394498,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.600000000000072,
+      "phase": "eat",
+      "cargo": 0.9000000000000004,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390528415608,
+        0.024945253381442083,
+        -4.20563916895086
+      ],
+      "pawGap": 4.0471811457750385e-8,
+      "floorGap": 2.988260711839489,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.650000000000073,
+      "phase": "eat",
+      "cargo": 0.8928571428571432,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543905278708205,
+        0.025025114174895006,
+        -4.205639169045954
+      ],
+      "pawGap": 4.776746474473279e-8,
+      "floorGap": 2.980349995534043,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.700000000000074,
+      "phase": "eat",
+      "cargo": 0.8857142857142861,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543905275489354,
+        0.024971608456699882,
+        -4.20563916910214
+      ],
+      "pawGap": 5.381669374501459e-8,
+      "floorGap": 2.9839181693652472,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.800000000000075,
+      "phase": "eat",
+      "cargo": 0.8714285714285719,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527502856,
+        0.024979139211539887,
+        -4.205639169110183
+      ],
+      "pawGap": 2.8243440777515466e-8,
+      "floorGap": 3.000528717558669,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 14.900000000000077,
+      "phase": "eat",
+      "cargo": 0.8571428571428577,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543905274968557,
+        0.0249881356990741,
+        -4.2056391691112305
+      ],
+      "pawGap": 1.510037436865919e-8,
+      "floorGap": 3.0087494518751057,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 15.000000000000078,
+      "phase": "eat",
+      "cargo": 0.8428571428571434,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496135,
+        0.024991609105488328,
+        -4.205639169111357
+      ],
+      "pawGap": 4.545271203266546e-8,
+      "floorGap": 3.0104387107413144,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 15.10000000000008,
+      "phase": "eat",
+      "cargo": 0.8285714285714292,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543905274960665,
+        0.024997095718491354,
+        -4.205639169111368
+      ],
+      "pawGap": 2.3838786009878344e-8,
+      "floorGap": 3.0045940055688725,
+      "turning": "up",
+      "clip": "roll"
+    },
+    {
+      "seconds": 15.200000000000081,
+      "phase": "eat",
+      "cargo": 0.814285714285715,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0543905274960634,
+        0.024996740473701595,
+        -4.205639169111369
+      ],
+      "pawGap": 3.10036670556116e-8,
+      "floorGap": 3.0020781361895787,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 15.300000000000082,
+      "phase": "eat",
+      "cargo": 0.8000000000000007,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024997616290382923,
+        -4.205639169111369
+      ],
+      "pawGap": 5.1918703047161826e-8,
+      "floorGap": 3.0051638410083004,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 15.400000000000084,
+      "phase": "eat",
+      "cargo": 0.7857142857142865,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024998324465739807,
+        -4.205639169111369
+      ],
+      "pawGap": 5.225052954460969e-8,
+      "floorGap": 3.009828193000619,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 15.450000000000085,
+      "phase": "eat",
+      "cargo": 0.7785714285714294,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000193273053722,
+        -4.205639169111369
+      ],
+      "pawGap": 0.00895267683411262,
+      "floorGap": 3.012661083448668,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 15.550000000000086,
+      "phase": "eat",
+      "cargo": 0.7642857142857151,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000645851782237,
+        -4.205639169111369
+      ],
+      "pawGap": 0.04282217650324059,
+      "floorGap": 3.015777453104815,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 15.700000000000088,
+      "phase": "eat",
+      "cargo": 0.7428571428571438,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999686046173773,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07629420972523991,
+      "floorGap": 3.0164057238142252,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 15.80000000000009,
+      "phase": "eat",
+      "cargo": 0.7285714285714295,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999762213858374,
+        -4.205639169111369
+      ],
+      "pawGap": 0.0795540196633184,
+      "floorGap": 3.015501559258703,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 15.900000000000091,
+      "phase": "eat",
+      "cargo": 0.7142857142857153,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499984545840874,
+        -4.205639169111369
+      ],
+      "pawGap": 0.0750752982344288,
+      "floorGap": 3.0144697983686677,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.000000000000092,
+      "phase": "eat",
+      "cargo": 0.7000000000000011,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499990164882881,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07756365288473865,
+      "floorGap": 3.013166899347307,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.100000000000094,
+      "phase": "eat",
+      "cargo": 0.6857142857142868,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499993693966634,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07973192073935019,
+      "floorGap": 3.0118067777866413,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.150000000000095,
+      "phase": "eat",
+      "cargo": 0.6785714285714297,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500007765489774,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07968666113120995,
+      "floorGap": 3.010676197135824,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.250000000000096,
+      "phase": "eat",
+      "cargo": 0.6642857142857155,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500003253255128,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07850056568070274,
+      "floorGap": 3.0094586039492004,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.350000000000097,
+      "phase": "eat",
+      "cargo": 0.6500000000000012,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500001724777803,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07210702250736047,
+      "floorGap": 3.008427736909218,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.4500000000001,
+      "phase": "eat",
+      "cargo": 0.635714285714287,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500001167440671,
+        -4.205639169111369
+      ],
+      "pawGap": 0.06288366486349446,
+      "floorGap": 3.0076066478167487,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.6000000000001,
+      "phase": "eat",
+      "cargo": 0.6142857142857157,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999993666672566,
+        -4.205639169111369
+      ],
+      "pawGap": 0.0455383514252294,
+      "floorGap": 3.0066328031191607,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.700000000000102,
+      "phase": "eat",
+      "cargo": 0.6000000000000014,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999995812252044,
+        -4.205639169111369
+      ],
+      "pawGap": 0.03585073485880659,
+      "floorGap": 3.0062828420967223,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.750000000000103,
+      "phase": "eat",
+      "cargo": 0.5928571428571443,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000002612506927,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02959764285129119,
+      "floorGap": 3.006207645441162,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.850000000000104,
+      "phase": "eat",
+      "cargo": 0.5785714285714301,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500000196046951,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02843869342395442,
+      "floorGap": 3.0064599599310555,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 16.950000000000106,
+      "phase": "eat",
+      "cargo": 0.5642857142857158,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500000132587728,
+        -4.205639169111369
+      ],
+      "pawGap": 0.028183078408906027,
+      "floorGap": 3.007054527410213,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.050000000000107,
+      "phase": "eat",
+      "cargo": 0.5500000000000016,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500000084047865,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027884296581641557,
+      "floorGap": 3.0078378581355727,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.15000000000011,
+      "phase": "eat",
+      "cargo": 0.5357142857142874,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000595332698,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02769411972304955,
+      "floorGap": 3.0088943120591223,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.25000000000011,
+      "phase": "eat",
+      "cargo": 0.5214285714285731,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000372602665,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02768355774606866,
+      "floorGap": 3.0101566670843924,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.35000000000011,
+      "phase": "eat",
+      "cargo": 0.5071428571428589,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000237702748,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02768359315312175,
+      "floorGap": 3.01151927210726,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.450000000000113,
+      "phase": "eat",
+      "cargo": 0.49285714285714466,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500000015649303,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02768362838870072,
+      "floorGap": 3.0128966637035686,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.550000000000114,
+      "phase": "eat",
+      "cargo": 0.4785714285714304,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000093376062,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02768368419556319,
+      "floorGap": 3.014217714604972,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.650000000000116,
+      "phase": "eat",
+      "cargo": 0.4642857142857162,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500000006557572,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02768367534825904,
+      "floorGap": 3.015587429787705,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.700000000000117,
+      "phase": "eat",
+      "cargo": 0.45714285714285907,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999918766006,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683625706540052,
+      "floorGap": 3.0169315842957842,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.800000000000118,
+      "phase": "eat",
+      "cargo": 0.44285714285714484,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999996743185,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683691247298685,
+      "floorGap": 3.01822358178321,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 17.90000000000012,
+      "phase": "eat",
+      "cargo": 0.4285714285714306,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999998060021,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683632863190522,
+      "floorGap": 3.019389441106769,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.00000000000012,
+      "phase": "eat",
+      "cargo": 0.41428571428571637,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999998726637,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683717038320534,
+      "floorGap": 3.0203948268510015,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.100000000000122,
+      "phase": "eat",
+      "cargo": 0.40000000000000213,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999999156743,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683668096563793,
+      "floorGap": 3.021214720671837,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.200000000000124,
+      "phase": "eat",
+      "cargo": 0.3857142857142879,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999994532344,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683686217587936,
+      "floorGap": 3.02182773958325,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.300000000000125,
+      "phase": "eat",
+      "cargo": 0.37142857142857366,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999996565464,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683636204586297,
+      "floorGap": 3.0222442834929133,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.350000000000126,
+      "phase": "eat",
+      "cargo": 0.36428571428571654,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000002735855,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02768362223675615,
+      "floorGap": 3.0223701107056704,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.450000000000127,
+      "phase": "eat",
+      "cargo": 0.3500000000000023,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000001752717,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683623889046542,
+      "floorGap": 3.022436530163163,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.55000000000013,
+      "phase": "eat",
+      "cargo": 0.3357142857142881,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.0250000000011219,
+        -4.205639169111369
+      ],
+      "pawGap": 0.0276837109001552,
+      "floorGap": 3.0222532034362932,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.65000000000013,
+      "phase": "eat",
+      "cargo": 0.32142857142857384,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000764504,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683649625965038,
+      "floorGap": 3.0218462267489716,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.75000000000013,
+      "phase": "eat",
+      "cargo": 0.3071428571428596,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02500000000047049,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02773001839505661,
+      "floorGap": 3.021239197930469,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.850000000000133,
+      "phase": "eat",
+      "cargo": 0.29285714285714537,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000304032,
+        -4.205639169111369
+      ],
+      "pawGap": 0.029653514990467474,
+      "floorGap": 3.0205585441566924,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 18.950000000000134,
+      "phase": "eat",
+      "cargo": 0.27857142857143113,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000189464,
+        -4.205639169111369
+      ],
+      "pawGap": 0.03977125278673391,
+      "floorGap": 3.019766146981646,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.050000000000136,
+      "phase": "eat",
+      "cargo": 0.2642857142857169,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000121324,
+        -4.205639169111369
+      ],
+      "pawGap": 0.05594092598372043,
+      "floorGap": 3.018873701325458,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.150000000000137,
+      "phase": "eat",
+      "cargo": 0.25000000000000266,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000076638,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07137028482087855,
+      "floorGap": 3.0178712448571714,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.25000000000014,
+      "phase": "eat",
+      "cargo": 0.23571428571428837,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000046582,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07908517553180014,
+      "floorGap": 3.016772893725713,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.35000000000014,
+      "phase": "eat",
+      "cargo": 0.22142857142857408,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000032923,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07787610951647711,
+      "floorGap": 3.0155871517822033,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.45000000000014,
+      "phase": "eat",
+      "cargo": 0.2071428571428598,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000020627,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07607461504726268,
+      "floorGap": 3.0142095908565816,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.550000000000143,
+      "phase": "eat",
+      "cargo": 0.1928571428571455,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000012536,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07971276311347536,
+      "floorGap": 3.0127634520544904,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.600000000000144,
+      "phase": "eat",
+      "cargo": 0.18571428571428836,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999989534,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07973137005332821,
+      "floorGap": 3.0120323696596403,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.750000000000146,
+      "phase": "eat",
+      "cargo": 0.16428571428571692,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.025000000000004463,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07963338446252796,
+      "floorGap": 3.010063140553278,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.800000000000146,
+      "phase": "eat",
+      "cargo": 0.15714285714285978,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999993045,
+        -4.205639169111369
+      ],
+      "pawGap": 0.07507303140784923,
+      "floorGap": 3.0089279459394005,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 19.900000000000148,
+      "phase": "eat",
+      "cargo": 0.14285714285714549,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999997042,
+        -4.205639169111369
+      ],
+      "pawGap": 0.06526732388056476,
+      "floorGap": 3.007882593122608,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.00000000000015,
+      "phase": "eat",
+      "cargo": 0.1285714285714312,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999999999841,
+        -4.205639169111369
+      ],
+      "pawGap": 0.05369869335039339,
+      "floorGap": 3.0071053366951523,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.10000000000015,
+      "phase": "eat",
+      "cargo": 0.1142857142857169,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999999068,
+        -4.205639169111369
+      ],
+      "pawGap": 0.04247937304005234,
+      "floorGap": 3.0065586593499196,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.200000000000152,
+      "phase": "eat",
+      "cargo": 0.10000000000000261,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999999276,
+        -4.205639169111369
+      ],
+      "pawGap": 0.03340991572372721,
+      "floorGap": 3.0062615957779775,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.300000000000153,
+      "phase": "eat",
+      "cargo": 0.08571428571428832,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999999547,
+        -4.205639169111369
+      ],
+      "pawGap": 0.028799916256763924,
+      "floorGap": 3.0062847522479927,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.400000000000155,
+      "phase": "eat",
+      "cargo": 0.07142857142857403,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999999713,
+        -4.205639169111369
+      ],
+      "pawGap": 0.02836545466019936,
+      "floorGap": 3.00666170562457,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.500000000000156,
+      "phase": "eat",
+      "cargo": 0.05714285714285974,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999999999983,
+        -4.205639169111369
+      ],
+      "pawGap": 0.028057593852404764,
+      "floorGap": 3.007364932088868,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.600000000000158,
+      "phase": "eat",
+      "cargo": 0.04285714285714545,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999999999989,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027762003160973985,
+      "floorGap": 3.0083376258513024,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.70000000000016,
+      "phase": "eat",
+      "cargo": 0.028571428571431162,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.02499999999999992,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683566368524586,
+      "floorGap": 3.00945981113227,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.80000000000016,
+      "phase": "eat",
+      "cargo": 0.014285714285716873,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054390527496063,
+        0.024999999999999963,
+        -4.205639169111369
+      ],
+      "pawGap": 0.027683495847409288,
+      "floorGap": 3.010665607895221,
+      "turning": null,
+      "clip": "eat"
+    },
+    {
+      "seconds": 20.900000000000162,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.054290378833928,
+        0.02499999999999997,
+        -4.205649211230739
+      ],
+      "pawGap": null,
+      "floorGap": 3.0123273557713643,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.000000000000163,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.053747256625116,
+        0.024999999999999984,
+        -4.2056842404963195
+      ],
+      "pawGap": 5.962875256305655e-8,
+      "floorGap": 3.01273918232067,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.100000000000165,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0528128903749128,
+        0.024999999999999988,
+        -4.2056840957778485
+      ],
+      "pawGap": 5.631670557911915e-8,
+      "floorGap": 3.0108199549807266,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.200000000000166,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.051520006918107,
+        0.02499999999999999,
+        -4.205575760863208
+      ],
+      "pawGap": 1.5721552122933134e-8,
+      "floorGap": 3.0060959752868275,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.300000000000168,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.049911243927601,
+        0.024999999999999998,
+        -4.205281065297253
+      ],
+      "pawGap": 5.4982162424245055e-8,
+      "floorGap": 2.999365652968789,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.35000000000017,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.04890830142419,
+        0.025000000000000005,
+        -4.205021355059828
+      ],
+      "pawGap": 2.6707260741383387e-8,
+      "floorGap": 2.994558329258391,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.45000000000017,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0468904328584006,
+        0.025000000000000005,
+        -4.204300484235278
+      ],
+      "pawGap": 3.9477662451350144e-8,
+      "floorGap": 2.9876340378096358,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.50000000000017,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.04571873897631,
+        0.024999999999999998,
+        -4.203778113230862
+      ],
+      "pawGap": 2.568357383812384e-8,
+      "floorGap": 2.983834312687837,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.600000000000172,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.043532394820648,
+        0.024999999999999998,
+        -4.202574307967997
+      ],
+      "pawGap": 5.291232225276097e-8,
+      "floorGap": 2.977593501974515,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.650000000000173,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0418103123317053,
+        0.025000000000000005,
+        -4.201469691470012
+      ],
+      "pawGap": 1.0906443030912359e-8,
+      "floorGap": 2.972241539196945,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.750000000000174,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0390645715819002,
+        0.025000000000000005,
+        -4.199275963424236
+      ],
+      "pawGap": 1.774940637627195e-8,
+      "floorGap": 2.965090862495946,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 21.850000000000176,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.036287104826674,
+        0.025000000000000005,
+        -4.19650614599662
+      ],
+      "pawGap": 3.013716489640386e-8,
+      "floorGap": 2.9586483716759444,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.000000000000178,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0321447063567843,
+        0.024999999999999998,
+        -4.1909933022067
+      ],
+      "pawGap": 2.591227780246874e-8,
+      "floorGap": 2.9451649072643473,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.10000000000018,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.029674200926215,
+        0.024999999999999998,
+        -4.1865138889740985
+      ],
+      "pawGap": 2.0482738761826817e-8,
+      "floorGap": 2.9357609790135504,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.20000000000018,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0275119589398756,
+        0.024999999999999998,
+        -4.181276326269709
+      ],
+      "pawGap": 2.1330298079668073e-8,
+      "floorGap": 2.9287682371923847,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.300000000000182,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0258429175456865,
+        0.024999999999999998,
+        -4.1756596011536145
+      ],
+      "pawGap": 0.007375740051788626,
+      "floorGap": 2.9258696536614726,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.400000000000183,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.024574385293485,
+        0.024999999999999998,
+        -4.1694823460776
+      ],
+      "pawGap": 0.026584868007725963,
+      "floorGap": 2.9290278419637534,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.500000000000185,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0237330614453555,
+        0.024999999999999998,
+        -4.163111179729037
+      ],
+      "pawGap": 0.024001703167626585,
+      "floorGap": 2.9350611240295055,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.550000000000185,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0233489744865683,
+        0.02500000000000001,
+        -4.158800830968367
+      ],
+      "pawGap": 0.018739836981922265,
+      "floorGap": 2.9406368086026786,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.650000000000187,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.023058085179186,
+        0.025000000000000005,
+        -4.153018065942412
+      ],
+      "pawGap": 0.014453883898516958,
+      "floorGap": 2.945497634817982,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.75000000000019,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.022912969565459,
+        0.025000000000000005,
+        -4.1461313878011845
+      ],
+      "pawGap": 0.013614723666121474,
+      "floorGap": 2.9479597568539964,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.85000000000019,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0229207931268745,
+        0.025000000000000005,
+        -4.139137315457872
+      ],
+      "pawGap": 0.01334046873377184,
+      "floorGap": 2.9543859877916065,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 22.95000000000019,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.023028285553276,
+        0.025000000000000005,
+        -4.13204278806975
+      ],
+      "pawGap": 0.013063913794208024,
+      "floorGap": 2.965190055638078,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.050000000000193,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0231919022554288,
+        0.025000000000000005,
+        -4.124889514283237
+      ],
+      "pawGap": 0.012792416441824293,
+      "floorGap": 2.9736234911492945,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.150000000000194,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0233774933521196,
+        0.025000000000000005,
+        -4.117764284641236
+      ],
+      "pawGap": 0.012547266496008784,
+      "floorGap": 2.9778057982257975,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.250000000000195,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0235619158735285,
+        0.025000000000000005,
+        -4.1107204039859395
+      ],
+      "pawGap": 0.012327541214769503,
+      "floorGap": 2.978805528018003,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.350000000000197,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.023745720874561,
+        0.025000000000000005,
+        -4.1032271838883165
+      ],
+      "pawGap": 0.012114183042824479,
+      "floorGap": 2.976871978243914,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.4500000000002,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0238982122565776,
+        0.025000000000000005,
+        -4.096250464962611
+      ],
+      "pawGap": 0.01192556582775814,
+      "floorGap": 2.973908836097766,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.5500000000002,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0240404061123614,
+        0.025000000000000005,
+        -4.088722292353496
+      ],
+      "pawGap": 0.011718074140513408,
+      "floorGap": 2.971185783252563,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.6500000000002,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0241574530274904,
+        0.025000000000000005,
+        -4.081343122074828
+      ],
+      "pawGap": 0.011544797443657117,
+      "floorGap": 2.969261022864057,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.700000000000202,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.024208041535791,
+        0.024999999999999998,
+        -4.07767237428944
+      ],
+      "pawGap": 0.011495691492134157,
+      "floorGap": 2.9685817268185852,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.850000000000204,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0243315354021902,
+        0.025000000000000005,
+        -4.066887911386214
+      ],
+      "pawGap": 0.011446225298850447,
+      "floorGap": 2.9670428542189953,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 23.900000000000205,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0243677611852804,
+        0.024999999999999998,
+        -4.0630828095624
+      ],
+      "pawGap": 0.011470774102864444,
+      "floorGap": 2.9665866599909294,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.000000000000206,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.024429336156258,
+        0.024999999999999998,
+        -4.055712794049792
+      ],
+      "pawGap": 0.01163395576501554,
+      "floorGap": 2.965849737012409,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.100000000000207,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0244820014900116,
+        0.024999999999999998,
+        -4.048360820267439
+      ],
+      "pawGap": 0.011932273047898546,
+      "floorGap": 2.9655083712343053,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.20000000000021,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0245281015975944,
+        0.024999999999999998,
+        -4.041088232255503
+      ],
+      "pawGap": 0.0064523684697813085,
+      "floorGap": 2.9658024069526707,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.30000000000021,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0245711325868334,
+        0.024999999999999998,
+        -4.033692052255929
+      ],
+      "pawGap": 0.01281895651716035,
+      "floorGap": 2.9667476659348577,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.40000000000021,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.02461151949282,
+        0.024999999999999998,
+        -4.026366770462385
+      ],
+      "pawGap": 0.009728808161335251,
+      "floorGap": 2.9684525647240116,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.500000000000213,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0246511062775703,
+        0.024999999999999998,
+        -4.019012043008731
+      ],
+      "pawGap": 0.013956731913318025,
+      "floorGap": 2.970896624633984,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.600000000000215,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0246905306221095,
+        0.024999999999999998,
+        -4.011670401191234
+      ],
+      "pawGap": 0.014554963702923012,
+      "floorGap": 2.973933106773715,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.700000000000216,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.024730404279163,
+        0.024999999999999998,
+        -4.004334847622569
+      ],
+      "pawGap": 0.014744764566328367,
+      "floorGap": 2.9774880070244896,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.750000000000217,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0247523411472446,
+        0.025000000000000005,
+        -4.000354754684652
+      ],
+      "pawGap": 0.009998252856580653,
+      "floorGap": 2.980445611962871,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.850000000000218,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0247919644128842,
+        0.025000000000000005,
+        -3.993304374796623
+      ],
+      "pawGap": 0.015828665710247113,
+      "floorGap": 2.984570336947992,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 24.95000000000022,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0248325056473444,
+        0.025000000000000005,
+        -3.9862599960787346
+      ],
+      "pawGap": 0.016411357771087855,
+      "floorGap": 2.9886157520265932,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.05000000000022,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.024875331034275,
+        0.025000000000000005,
+        -3.9789894394759737
+      ],
+      "pawGap": 0.01670140191895639,
+      "floorGap": 2.9929070871229424,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.150000000000222,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0249198535379502,
+        0.025000000000000005,
+        -3.971600405007427
+      ],
+      "pawGap": 0.01686790183869654,
+      "floorGap": 2.9970732198864223,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.250000000000224,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0249667452687032,
+        0.025000000000000005,
+        -3.963977455741834
+      ],
+      "pawGap": 0.017906118099915855,
+      "floorGap": 3.000971524655319,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.350000000000225,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.025012902341841,
+        0.025000000000000005,
+        -3.956610419550078
+      ],
+      "pawGap": 0.02158365319732058,
+      "floorGap": 3.0039214333698507,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.450000000000227,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0250591918125744,
+        0.025000000000000005,
+        -3.949336533359764
+      ],
+      "pawGap": 0.021791769508599713,
+      "floorGap": 3.002200025117398,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.500000000000227,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0250850743505606,
+        0.024999999999999998,
+        -3.9453078970628703
+      ],
+      "pawGap": 0.011631064221494002,
+      "floorGap": 2.9968546579903688,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.60000000000023,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0251305521204497,
+        0.024999999999999998,
+        -3.9383019483257686
+      ],
+      "pawGap": 5.7033313747905604e-8,
+      "floorGap": 2.9941300617039057,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.70000000000023,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.025178981854975,
+        0.024999999999999998,
+        -3.930917349005219
+      ],
+      "pawGap": 3.687792772577755e-8,
+      "floorGap": 2.9940991327231035,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.80000000000023,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.025226610367945,
+        0.024999999999999998,
+        -3.923723341700371
+      ],
+      "pawGap": 4.3171287492400944e-8,
+      "floorGap": 2.9966885161770307,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.900000000000233,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": false,
+      "position": [
+        2.0252760248260375,
+        0.024999999999999998,
+        -3.9163213255986276
+      ],
+      "pawGap": 4.3374669898900394e-8,
+      "floorGap": 3.0012763115544487,
+      "turning": null,
+      "clip": "idle_float"
+    },
+    {
+      "seconds": 25.950000000000234,
+      "phase": "rest",
+      "cargo": 0,
+      "meals": 1,
+      "complete": true,
+      "position": [
+        2.0253119067684753,
+        0.02500000000000001,
+        -3.910978076278816
+      ],
+      "pawGap": 4.631199577461735e-8,
+      "floorGap": 3.003578934583524,
+      "turning": null,
+      "clip": "idle_float"
+    }
+  ]
+}

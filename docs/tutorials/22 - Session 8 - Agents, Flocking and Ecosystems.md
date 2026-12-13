@@ -4,9 +4,17 @@ tags: [tutorial, agents, session-8, procedural-world-building]
 
 # Session 8 — Agents, Flocking and Ecosystems
 
+## Current status — November 4
+
+The bird experiment below is a historical learning record. It was retired after review of clipping and weak world interaction. The local replacement is **Otter Cove**: eight coastal agents with finite prey, resting companions, maternal care, visitor reactions and kelp feedback. Seals, sea lions and gulls remain future ideas.
+
+[Current Otter Cove tutorial](23%20-%20Otter%20Cove%20-%20Social%20Agents%20and%20Shared%20Habitat.md) · [dated evidence](2026-11-04%20-%20Progress%20Log.md).
+
+## Historical experiment
+
 ## What this study explores
 
-Session 8 asks how a small set of rules can make an agent act, and how many agents can create a larger pattern without following a single scripted path. This desktop study adds a separate Agents workspace to the living island. A bird has an energy need, a limited view, a current behavior state and neighbors it can react to. Visitors, plants and water change the conditions around it.
+Session 8 asks how a small set of rules can make an agent act, and how many agents can create a larger pattern without following a single scripted path. This desktop study adds an Agents workspace that renders the existing Living coast, using the same terrain seed, biome materials, tide shader, L-system trees, rocks, grass, reefs and paths. A bird has an energy need, a limited view, a current behavior state and neighbors it can react to. Visitors, plants and water change the conditions around it.
 
 Open the local preview with `cd app && npm run dev`, then visit `http://127.0.0.1:5173/?agents=1`. The Agents workspace is a separate desktop tab. Pocket Island keeps its own mobile simulation.
 
@@ -27,30 +35,44 @@ The deck also discusses stigmergy, crowds, behavior trees and richer perception 
 
 `Agent needs + what it can sense → state choice → movement → resource use or seed transport → habitat changes → new conditions for agents`
 
-The creek has a second visible chain:
+The coast has a second visible chain:
 
-`Spilled residue on land + rain → runoff into creek → organic load → lower water clarity and oxygen index → shoreline plant response`
+`Spilled residue on land + rain → runoff into coastal water → organic load → lower water clarity and oxygen index → shoreline plant response`
 
-USGS describes biochemical oxygen demand as oxygen used by microorganisms while breaking down organic matter. The creek values here are normalized teaching indicators, not measured concentrations or a predictive water-quality model. Sunlight dries surface water; it does not remove a dropped cup or instantly erase the residue. Cleanup removes cups and most land residue, while the creek retains its load and recovers gradually. See [USGS: Biochemical Oxygen Demand](https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water).
+USGS describes biochemical oxygen demand as oxygen used by microorganisms while breaking down organic matter. The water values here are normalized teaching indicators, not measured concentrations or a predictive water-quality model. Sunlight dries surface water; it does not remove a dropped cup or instantly erase the residue. Cleanup removes cups and most land residue, while the coastal water retains its load and recovers gradually. See [USGS: Biochemical Oxygen Demand](https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water).
 
 ## Parameters to change
 
 | Control | What the simulation changes | What to watch |
 |---|---|---|
 | Visitor arrival | Scheduled alien arrivals, up to a finite pool of 12 | Cups and spill sites increase over time |
-| Vision radius, 3–16 m | The neighborhood an individual can perceive | Which birds notice food, visitors or flockmates |
+| Vision radius, 3–16 u | The neighborhood an individual can perceive | Which birds notice food, visitors or flockmates |
 | Flock response, 0–1.5 | Strength of separation, alignment and cohesion | Spacing and how tightly a flock turns together |
-| Rain intensity, 0–100% | Rate at which surface residue moves into the creek | Land load falls as creek load rises |
+| Rain intensity, 0–100% | Rate at which surface residue moves into the creek | Land load falls as coastal load rises |
 | Tip a boba tea | Adds one cup, seven visible pearls and 1.2 normalized land-residue units | Agent attention and the persistent cup |
 | Invite visitor | Adds one arriving visitor to the bounded pool | The visitor's arrival → sip → leave states |
 | Clean the shore | Removes cups and 88% of land residue | Creek load remains; recovery is not instant |
 | Camera view | Island overview, bird-follow or creek view | How the same process reads at different scales |
 
-The unit label is illustrative: one map unit is drawn as one metre. The 3D landscape is a designed teaching island, not a surveyed site. Simulation time is accelerated and the water indicators are dimensionless.
+Lengths are displayed in world units (u), with no claim of physical metre calibration. The 3D landscape is a designed teaching island, not a surveyed site. Simulation time is accelerated and the water indicators are dimensionless.
 
-## Progress captures
+## Visual correction — restore the existing world
 
-**Baseline island:** birds, shrubs, creek, and the local perception field.
+The first Agents scene was rejected by the owner because the sparse circular ground removed the identity of the original procedural world. The new Agents study now mounts its characters inside the actual Living coast renderer. It does not substitute a new island mesh or a new forest style.
+
+![Agents in the restored Living coast](images/2026-11-03/04-restored-living-coast.png)
+
+![Birds among the existing trees and coastline](images/2026-11-03/05-bird-in-the-forest.png)
+
+**What is connected:** birds follow terrain height; fruit patches start in open land away from trunks; seed establishment checks elevation above the tide, slope and moisture. A successful agent seed also adds a young tree to this view's ecology population. Runoff changes a local coastal plume, and a simple stress term applies to nearby low shoreline trees. The original study remains available through **All world controls**. These views use the same world design but have independent live state.
+
+**Model boundary:** runoff is still a normalized transfer model, not a spatial water solver. The outlet is chosen from nearby shallow coastal cells. The plume illustrates that local load; it does not calculate chemical transport through a real estuary. Existing terrain and vegetation time advances at 0.15 of the agent clock in this view so the long-term landscape remains readable during a short bird observation.
+
+**Interaction:** drag to orbit, scroll to zoom, choose **Follow bird** for a closer view, and press **Whole coast** or Escape to reframe the landscape. Space pauses the experiment. **How the rules work** also shows the selected bird's perception boundary draped over the terrain.
+
+## Rejected first attempt — historical captures
+
+**Rejected circular scene, before the correction:** birds, shrubs, creek, and the local perception field.
 
 ![Session 8 Agents island baseline](images/2026-11-03/01-agents-island.png)
 
@@ -69,9 +91,9 @@ The unit label is illustrative: one map unit is drawn as one metre. The 3D lands
 ### 2. Change perception only
 
 1. Leave flock response at `0.72` and pause the simulation.
-2. Set vision to `3 m`; note the selected bird's neighbor count and decision explanation.
-3. Set vision to `16 m`; resume and watch which neighbors or resources become available to it.
-4. Reset, keep vision fixed at `8 m`, and compare flock response `0.1` with `1.4`.
+2. Set vision to `3 u`, resume briefly, then pause and note the selected bird's neighbor count and decision explanation.
+3. Set vision to `16 u`; resume and watch which neighbors or resources become available to it. Decisions update while the model runs.
+4. Reset, keep vision fixed at `8 u`, and compare flock response `0.1` with `1.4`.
 
 Record what you expected first, then what the island actually did. Do not change both controls in one comparison.
 
@@ -84,9 +106,9 @@ Record what you expected first, then what the island actually did. Do not change
 ### 4. Trace pollution rather than just color
 
 1. Reset; tip three cups in the meadow.
-2. Set rain to `0%` and record land residue and creek load.
-3. Set rain to `80%`, switch to **Creek view**, and record both values again after 15–20 seconds.
-4. Press **Clean the shore**. Check the cup count, land residue and creek load separately.
+2. Set rain to `0%` and record land residue and coastal load.
+3. Set rain to `80%`, switch to **Coastal water**, and record both values again after 15–20 seconds.
+4. Press **Clean the shore**. Check the cup count, land residue and coastal load separately.
 5. Pause rain and let the creek run. Observe the gradual recovery rather than expecting the cleanup button or sunshine to erase water pollution instantly.
 
 ### 5. Follow a seed between agents and habitat
@@ -104,11 +126,11 @@ Record what you expected first, then what the island actually did. Do not change
 - **What surprised me or did not change:**
 - **A follow-up test that would isolate the cause:**
 
-The interface and rules are implemented. The observations above are proposed experiments; add your own results after trying them. Do not report a result as personally tested until you have watched it in the app.
+The interface and rules are implemented. During the development review of the corrected view, the panel reached 14 shrubs and 2 new seedlings; this is a development observation, not a personal student result. The observations above are proposed experiments; add your own results after trying them. Do not report a result as personally tested until you have watched it in the app.
 
 ## Reflection
 
-The central insight is that the agent does not need to understand the whole island. It follows its needs and responds to a limited neighborhood. A flock is the pattern produced by these local responses. Seed movement then links animal behavior to plant distribution, while rain links a spill on land to creek conditions. The inspector and connection panel make those hidden rules visible enough to compare.
+The central insight is that the agent does not need to understand the whole island. It follows its needs and responds to a limited neighborhood. A flock is the pattern produced by these local responses. Seed movement then links animal behavior to plant distribution, while rain links a spill on land to coastal conditions. The inspector and connection panel make those hidden rules visible enough to compare.
 
 ## References
 

@@ -130,3 +130,71 @@ The app opening combines a flat illustrated map with dimensional scenery. Preser
 Station stickers are buttons: selection starts the matching narration and moves the train along the route. Show selection in both the numbered badge and the card. Provide keyboard focus, ordinary transport controls and reduced-motion behavior. The woodland follows the story clock, pauses with it, and is decorative scenery rather than simulated plant growth. Use Overcooked's world-map journey as an interaction reference, with original artwork and a course-specific route.
 
 Keep station navigation and transport controls quiet. The story should begin with a question, show a consequence, and invite an experiment. Subtitles must remain readable over the scene. Detailed experiments keep their own diagnostic colors and expose live values; cinematic styling must not imply that independent models are physically coupled. Use large, clustered broadleaf crowns at the frame edges against a blue-grey clearing, with quiet green/ochre toon lighting and continuous depth motion along two roadside lanes. The map stays readable and stable as near crowns pass faster than distant ones. On phones, stack the map, complete note card and caption in one reading flow. The default cut is 2:56 with a 14-second opening. Use a warm synthetic elderly narrator, natural pauses and quiet ambience. The earlier ghost-like audition is superseded; the full short narration remains subject to owner listening review.
+
+
+## November 3 — adding agents must preserve the world
+
+The owner rejected the sparse circular Agents scene. New lesson work must extend the existing Living coast terrain, materials, vegetation, shoreline and atmosphere. Reuse its renderer and habitat samples. Do not replace the landscape with a flat demonstration floor. Characters should belong to the scale and colors of the existing forest. Keep the world visually dominant and put decisions and environment feedback in compact paper inspectors. The corrected Agents view is a local preview awaiting owner review.
+
+
+## Sea otter coast — November 4, local prototype
+
+The user supplied a painted otter-and-gull coastal illustration. The lead character is a sea otter. Use cream faces, rounded brown bodies, mint water, plum-gray rock shadows, mustard-olive marine vegetation and restrained peach reflections. Favor broad painted light shapes and subtle material texture while keeping depth and collision surfaces readable. This direction applies to the coastal animal study; keep the existing paper controls and preserve the original world geometry. The local prototype now uses these materials and rounded animals in a cropped inlet. Keep facial direction readable in a back-floating pose. Contact must be shown by nearby paws, never a long connector. Use gentle turns and continuous transitions between sleeping, waking and handling a stone. [Reference and scope](docs/tutorials/2026-11-04%20-%20Progress%20Log.md).
+
+## Birthday Atlas / November 17 local exploration
+
+Use warm paper, forest ink, muted sea-glass water and small golden birthday lights. Keep the globe geographically recognizable. Institution information belongs on a quiet invitation card; scene facts belong in a field notebook. Notes and photographs become the final visual artifact.
+
+Illustration may simplify surfaces, but it must not replace anatomy or behavioral continuity. The new Sekiu has a skinned torso and tail, articulated flippers and shoulder–elbow–wrist chains. Hands share a held-object target; a meal begins after reaching and collecting prey, not by spawning food at the mouth. Official portraits remain distinct from the stylized character and retain attribution.
+
+
+## November 17 — rejected shape study and revised animal direction
+
+This supersedes the rounded procedural animal and deliberate low-polygon treatment for Sekiu. The owner rejected both the original model and the latest faceted revision: the face reads backward, vegetation is sparse, and motion feels robotic. Do not treat reduced polygon count as the art direction. The supplied game references call for clean silhouettes, coherent anatomy, intentional color regions, soft stylized shading, and a convincing inhabited coast. Use enough geometry to support shape and deformation.
+
+The next character must be evaluated from front, side and three-quarter views before integration. Establish a clear muzzle/crown/neck orientation in both back-floating and prone swimming. Build deliberate animation poses, curved movement, acceleration, deceleration, overlap and stable paw contact. Do not substitute uniform translation plus sine-wave limb rotations for authored swimming. A successful build or rig test does not approve the visual result.
+
+Blender 5.0.1 is available locally and its GLB exporter was verified. Community topology, sculpting, rigging/animation and game-export skills were installed from ProkStudio/skills. These are workflow instructions, not downloaded character assets. No replacement Blender character has been completed yet.
+
+
+## November 17 — shore reference study, pending review
+
+The small `?shorestudy=1` scene tests visible branch structure, irregular leaf sprays, a continuous meadow and a readable shallow-water edge. Use coherent leaf clusters rather than per-leaf color noise. Distinguish broadleaf and evergreen silhouettes. Keep foreground, middle ground and distant mountains legible through lighting and atmosphere. Seasonal variants preserve geography while adjusting foliage, ground color and sunlight together.
+
+Foreground tree anchors may be composed deliberately; label the procedural branching and habitat-selected distribution accurately. The first study is not owner-approved, and its existing Sekiu model still needs a separate character review. Do not expand or claim reference fidelity solely because build checks pass.
+
+
+## November 17 — forest-coast direction
+
+The current Birthday Atlas uses the supplied forest-river reference: tall open trunks, layered conifer branches, blue distance, slate rocks, warm sand and reflective blue water. The whole-bay camera is lower than the earlier survey view. Trees grow only on sufficiently high sampled terrain; grass and kelp occupy different elevation bands. Preserve readable shoreline foam and animal silhouettes.
+
+The globe keeps recognizable geography, seasonal snow and date confidence. Its ocean uses the same blue/teal family rather than forcing forest colors onto every biome. The interface and birthday card use warm ivory, navy/teal text and small ochre accents. Existing research laboratories and Pocket Island remain independent. This is a local art pass awaiting user review, not a claim of matching the reference game's asset quality.
+
+
+## December 1 — Binding visual grammar for the sea-otter habitat
+
+This section supersedes earlier soft pebble, uniformly grey-green and generic low-poly treatments **for Birthday Bay**. The user explicitly requested that the style persist across procedural parameter changes. Source references are the supplied Otterly Lost underwater/surface frames. Learn their form, painted light and spatial composition; do not copy their wrecks, clothing or decorative content.
+
+1. **Rock silhouette first.** Use broad asymmetrical fractured planes, offset strata, recessed joins and wide tops. A rounded cylinder with lines painted on it fails. Bevels may soften a few corners, but dominant planes must remain readable. Multiple seeded forms share one geological language. Exposure changes ledge wear; the sun does not reshape geology.
+2. **Marine silhouettes.** Long continuous curling blades, narrower current-exposed streamers and shorter broad understory forms. Avoid paired leaves on upright woody stems, identical three-prong fans, spears and origami corners. Holdfasts stay rooted; bending travels along the blade. Vary lengths within coherent patches, not uniform rows.
+3. **Pigment identity.** Cream/ochre sand, slate/lilac rock, ochre kelp with restrained wine understory, cyan distant water. Keep broad two/three-value light shapes. Sparse directed marks describe a surface; grain, random spots and glossy gradients cannot substitute for structure.
+4. **Parameter changes remain in this language.** Substrate/depth/slope/light gate vegetation; exposure and stable seed select shapes. Current changes bending and cadence. Biomass changes rooted blade extent. Day, season and weather alter illumination, mist and wetness while preserving material identity. Greater depth is not a uniform green overlay.
+5. **Composition.** Keep a continuous curved sandy/open-water route. Large masses frame it and smaller growth remains subordinate. Preserve foreground/middle/distance separation. Following the otter favours a readable face and actual water contact; never spawn set dressing merely to fill space.
+6. **Acceptance.** Inspect real renderer images at more than one parameter setting. Compare silhouettes, value grouping and empty space to the references. Build/tests establish function, not artistic approval. Do not claim style fidelity without user review.
+
+`app/src/coastalArtDirection.ts` centralizes pigment and form families; `coastalRockForms.ts` generates the rock geometry. Existing tools, objects, birthday/postcard flow and aquarium/native-habitat distinction remain in scope. Do not add new scene content to disguise unresolved art direction.
+
+
+### Habitat density clarification — December 1 audit
+
+Sparse everywhere and dense everywhere are both rejected. Prefer coherent planted masses with a fuller interior, feathered margin and connected open water. Density is a local composition rule conditioned by substrate, light and flow, not a global object-count increase. Any screen-coverage percentages are artistic trial targets, not ecological measurements. Evaluate all four habitat views: do not infer successful visual zoning from code classifications or tests alone.
+
+
+### Structural separation — supersedes the four-view composition template
+
+Four cameras or palette variations do not count as four environments. Generate distinct bed morphology first: low-relief shallow sand, unequal reef terraces/crevices, deeper forest bowl with an upper canopy and open glade, and wavy soft-bottom meadow ridges. Exclude tall kelp from sandy provinces. Give each province a different height distribution and planting footprint; keep pigments and brush grammar shared. Province boundaries may blend, but the local structural identities must remain legible. Verify all four real views before reporting a change as visually complete. The arranged province topology is art-directed and must not be described as surveyed geography.
+
+
+### Kelp morphology correction — December 1
+
+A thin vertical stipe topped with a detached flower crown is rejected, even in the forest province. Use continuous basal ribbons with unequal length, reversing centreline bends, curled tips and soft folds. Short blades must narrow with their actual height; do not shrink a tall plant into broad round leaves. Keep root counts bounded and water routes open. Preserve this form grammar when depth or current changes; do not substitute leaf density for silhouette quality.

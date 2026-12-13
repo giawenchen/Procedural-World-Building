@@ -19,6 +19,15 @@ const PocketIsland = lazy(() => import('./PocketIsland'))
 const ControlledStudies = lazy(() => import('./ComparisonLab.tsx'))
 // oxlint-disable-next-line react/only-export-components
 const ForestHeist = lazy(() => import('./ForestHeist.tsx'))
+// oxlint-disable-next-line react/only-export-components
+const ShoreStudy = lazy(() => import('./ShoreStudy'))
+// oxlint-disable-next-line react/only-export-components
+const BayComposition = lazy(() => import('./BayComposition'))
+const isBayComposition = new URLSearchParams(location.search).has('baystudy')
+const isShoreStudy = new URLSearchParams(location.search).has('shorestudy')
+// oxlint-disable-next-line react/only-export-components
+const BirthdayAtlas = lazy(() => import('./BirthdayAtlas'))
+const isBirthdayAtlas = new URLSearchParams(location.search).has('birthdays')
 const isForestStory = new URLSearchParams(location.search).get('story') === 'forest'
 const isAgentsLab = new URLSearchParams(location.search).has('agents')
 // oxlint-disable-next-line react/only-export-components
@@ -34,6 +43,6 @@ const root:Root=import.meta.hot?.data.root??createRoot(document.getElementById('
 if(import.meta.hot)import.meta.hot.data.root=root
 root.render(
   <StrictMode>
-    {isAgentsLab ? <Suspense fallback={<p>Preparing the agent field…</p>}><AgentsLab /></Suspense> : isForestStory ? <Suspense fallback={<p>Preparing a rather questionable expedition…</p>}><ForestHeist /></Suspense> : isMobile ? <Suspense fallback={<p>Preparing your island…</p>}><PocketIsland /></Suspense> : isExperiments ? <Suspense fallback={<p>Preparing comparisons…</p>}><ControlledStudies /></Suspense> : isJourneyExport ? <Suspense fallback={<p>Preparing film export…</p>}><JourneyExport /></Suspense> : isAtlasFilm ? <Suspense fallback={<p>Preparing course experiments…</p>}><AtlasFilm /></Suspense> : isExhibition ? <Suspense fallback={<p>Preparing the exhibition…</p>}><Exhibition /></Suspense> : <App />}
+    {isBayComposition ? <Suspense fallback={<p>Opening the waterline study…</p>}><BayComposition /></Suspense> : isShoreStudy ? <Suspense fallback={<p>Opening the shore study…</p>}><ShoreStudy /></Suspense> : isBirthdayAtlas ? <Suspense fallback={<p>Opening a little birthday atlas…</p>}><BirthdayAtlas /></Suspense> : isAgentsLab ? <Suspense fallback={<p>Preparing the agent field…</p>}><AgentsLab /></Suspense> : isForestStory ? <Suspense fallback={<p>Preparing a rather questionable expedition…</p>}><ForestHeist /></Suspense> : isMobile ? <Suspense fallback={<p>Preparing your island…</p>}><PocketIsland /></Suspense> : isExperiments ? <Suspense fallback={<p>Preparing comparisons…</p>}><ControlledStudies /></Suspense> : isJourneyExport ? <Suspense fallback={<p>Preparing film export…</p>}><JourneyExport /></Suspense> : isAtlasFilm ? <Suspense fallback={<p>Preparing course experiments…</p>}><AtlasFilm /></Suspense> : isExhibition ? <Suspense fallback={<p>Preparing the exhibition…</p>}><Exhibition /></Suspense> : <App />}
   </StrictMode>,
 )

@@ -78,7 +78,7 @@ export function coastalWater(map:THREE.DataTexture){return new THREE.ShaderMater
  #include <tonemapping_fragment>
  #include <colorspace_fragment>
  }`})}
-export function disposeScene(scene:THREE.Scene){const geometries=new Set<THREE.BufferGeometry>(),materials=new Set<THREE.Material>();scene.traverse(obj=>{if(obj instanceof THREE.Mesh||obj instanceof THREE.Line||obj instanceof THREE.Points){geometries.add(obj.geometry);for(const m of Array.isArray(obj.material)?obj.material:[obj.material])materials.add(m)}});geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose())}
+export function disposeScene(scene:THREE.Object3D){const geometries=new Set<THREE.BufferGeometry>(),materials=new Set<THREE.Material>();scene.traverse(obj=>{if(obj instanceof THREE.Mesh||obj instanceof THREE.Line||obj instanceof THREE.Points){geometries.add(obj.geometry);for(const m of Array.isArray(obj.material)?obj.material:[obj.material])materials.add(m)}});geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose())}
 
 /** Toon ramps preserve actual scene shadows and per-instance species colors. */
 export function foliageMaterial(){

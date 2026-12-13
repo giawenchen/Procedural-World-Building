@@ -1,0 +1,22 @@
+Asset: sekiu.jpg
+Subject: Sekiu, the Seattle Aquarium sea otter.
+Publisher/source credit: Seattle Aquarium.
+Individual photographer: Not identified in the source article's image caption.
+Article: Get to know Sekiu the sea otter: Caretaker Q&A
+Article published: August 1, 2022
+Article URL: https://www.seattleaquarium.org/stories/get-know-sekiu-sea-otter-caretaker-qa/
+Original image URL: https://www.seattleaquarium.org/wp-content/uploads/2023/08/sea-otter-interview-sekiu.jpg
+Retrieved: November 17, 2026
+Local file: Original downloaded JPEG, 800 x 706 pixels; no image edits.
+Identification: The article identifies this image as Sekiu swimming with her head above water.
+Rights: Original source image; no open license or transfer of rights is asserted.
+
+Data conventions:
+All atlas coordinates are approximate public institution markers, not animal tracking.
+DOC uses its Wellington national office; Sheldrick uses its public Nairobi Nursery.
+Unknown dates are omitted rather than assigned placeholder days.
+Pesto retains January 2024 only because official sources disagree on January 30/31.
+Schuster's August 28 is a celebration date; exact birth date is uncertain.
+Shujaa's birth date is explicitly estimated by the Trust.
+Monterey's named roster was checked on November 17, 2026; Rosa is not included.
+Official source URLs and record-specific qualifications are in birthdayData.ts.

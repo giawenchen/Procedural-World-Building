@@ -1,0 +1,5 @@
+Natural Earth 1:110m land polygons. Public domain.
+Source: https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/
+Downloaded GeoJSON: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson
+Retrieved: 2026-11-17
+Used for recognizable real-world coastlines; snow and daylight are illustrative procedural overlays.

@@ -1,0 +1,19 @@
+.ow-stage canvas {
+  cursor: grab;
+  touch-action: none;
+}
+
+.ow-controls button.ow-act {
+  background: #1c4a32;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.ow-controls button.ow-act:hover {
+  background: #245c3f;
+}
+
+.ow-controls button:disabled {
+  opacity: .45;
+  cursor: default;
+}

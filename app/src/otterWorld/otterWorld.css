@@ -1,0 +1,114 @@
+#otter-world {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #a9b58d;
+  color: #1c4a32;
+  font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.ow-stage,
+.ow-wash {
+  position: absolute;
+  inset: 0;
+}
+
+.ow-stage canvas {
+  display: block;
+}
+
+.ow-wash {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ow-wash-run {
+  animation: ow-wash .5s ease-out;
+}
+
+@keyframes ow-wash {
+  from { opacity: .85; }
+  to { opacity: 0; }
+}
+
+.ow-sign {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 10px 16px 11px;
+  border-radius: 6px;
+  background: #1c4a32;
+  color: #ffffff;
+}
+
+.ow-sign h1 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+.ow-state {
+  margin: 3px 0 0;
+  min-height: 1.3em;
+  font-size: 13px;
+  color: #dfeccf;
+}
+
+.ow-controls {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 8px;
+  background: #f6f7ee;
+}
+
+.ow-controls button {
+  padding: 7px 13px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #1c4a32;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ow-controls button:hover {
+  background: #e3e9d3;
+}
+
+.ow-controls button[data-view][aria-pressed='true'] {
+  background: #1c4a32;
+  color: #ffffff;
+}
+
+.ow-controls button:focus-visible {
+  outline: 2px solid #c4472f;
+  outline-offset: 1px;
+}
+
+.ow-note {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  max-width: 300px;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #f6f7ee;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+@media (max-width: 720px) {
+  .ow-note {
+    left: 20px;
+    right: 20px;
+    bottom: 72px;
+    max-width: none;
+  }
+}

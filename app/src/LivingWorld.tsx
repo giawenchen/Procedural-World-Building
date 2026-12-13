@@ -13,18 +13,20 @@ import { seedSite } from './worldJourney'
 import { LivingPerspectives, emptyPerspectiveHud } from './LivingPerspectives'
 import type { PerspectiveMode } from './LivingPerspectives'
 import './LivingPerspectives.css'
+import type { WorldExtension } from './worldExtension'
 
 const defaults={temperature:.75,moisture:.63,relief:1,resolution:160,season:.25,tide:1.4,period:24,current:2,wind:1.5,direction:25,swirl:1,growth:1,reproduction:1,dispersal:8,competition:5,iterations:2,angle:30,density:.75,pathCost:12,reef:1,fog:.001}
 type Settings=typeof defaults
 type View='Landscape'|'Biomes'|'Moisture'|'Temperature'|'Germination'
-export default function LivingWorld({layers,solo,active,exhibit,command,film}:{layers:Layer[];solo:number|null;active:boolean;exhibit?:'tide'|'forest';command?:ExhibitCommand;film?:{current:FilmLink}}){
+export default function LivingWorld({layers,solo,active,exhibit,command,film,extension,sceneOnly=false,clockRunning}:{layers:Layer[];solo:number|null;active:boolean;exhibit?:'tide'|'forest';command?:ExhibitCommand;film?:{current:FilmLink};extension?:WorldExtension;sceneOnly?:boolean;clockRunning?:boolean}){
  const [s,setS]=useState(defaults),[running,setRunning]=useState(false),[view,setView]=useState<View>('Landscape'),[vectors,setVectors]=useState(false),[skeleton,setSkeleton]=useState(false),[specimen,setSpecimen]=useState(false),[wire,setWire]=useState(false),[reset,setReset]=useState(0)
  const [hud,setHud]=useState({time:0,trees:0,births:0,deaths:0,sea:0,coral:0,exposed:0,route:0,triangles:0,fps:0})
  const [rules,setRules]=useState(false)
  const [perspective,setPerspective]=useState<PerspectiveMode>('orbit'),[journeyHud,setJourneyHud]=useState(emptyPerspectiveHud)
  const mount=useRef<HTMLDivElement>(null),plot=useRef<HTMLCanvasElement>(null),cmd=useRef<{camera:(v:string)=>void;step:(seconds?:number)=>void;save:()=>void}|null>(null)
  const presetCamera=useRef('Overview'),presetSeconds=useRef(0),presetCommand=useRef('')
- const live=useRef({s,running,view,vectors,wire,active,skeleton,specimen,perspective});useEffect(()=>{live.current={s,running,view,vectors,wire,active,skeleton,specimen,perspective}},[s,running,view,vectors,wire,active,skeleton,specimen,perspective])
+ const effectiveRunning=clockRunning??running
+ const live=useRef({s,running:effectiveRunning,view,vectors,wire,active,skeleton,specimen,perspective});useEffect(()=>{live.current={s,running:effectiveRunning,view,vectors,wire,active,skeleton,specimen,perspective}},[s,effectiveRunning,view,vectors,wire,active,skeleton,specimen,perspective])
  const set=(k:keyof Settings,v:number)=>setS(p=>({...p,[k]:v}))
  useEffect(()=>{
   const el=mount.current;if(!el)return
@@ -79,6 +81,7 @@ export default function LivingWorld({layers,solo,active,exhibit,command,film}:{l
   }
   const pathMat=new THREE.MeshStandardMaterial({color:'#eac291',side:THREE.DoubleSide,roughness:1});route(0)
   let lastTrees=-1,lastSeason=-1,lastReefSea=Infinity,lastReefDensity=-1,lastHiddenId:number|null=null;let time=0,accumulator=0,last=performance.now(),frame=0,lastHud=0,lastColor='',reefCount=0,frames=0,frameStart=last,rate=0
+  const layer=extension?.({scene,camera,renderer,controls,height,habitat,ecology,waterMaterial:waterMat})
   const history:number[]=[ecology.plants.length]
   function filmSettings(){const r=film?.current.request;return r&&r.story===exhibit&&filmSetup===`film-${exhibit}`?{...live.current.s,tide:r.story==='tide'?r.tideAmplitude:0,growth:r.growthRate}:live.current.s}
   function tick(){time+=1/30;const cfg=filmSettings(),sea=tideAt(time,cfg.tide,cfg.period);if(Math.round(time*30)%15===0){if(exhibit!=='tide')stepEcology(ecology,habitat,.5,sea,cfg.growth,cfg.reproduction,cfg.dispersal,cfg.competition);history.push(ecology.plants.length);if(history.length>180)history.shift()}
@@ -99,7 +102,7 @@ export default function LivingWorld({layers,solo,active,exhibit,command,film}:{l
   function animate(now:number){frame=requestAnimationFrame(animate);const dt=Math.min((now-last)/1000,.1);last=now;if(!live.current.active||document.hidden){perspectives.suspend();return}
    const cfg=filmSettings(),shot=film?.current.request;const filming=!!shot&&shot.story===exhibit&&filmSetup===`film-${exhibit}`
    if(filming){while(time+1/60<shot.modelTime)tick()}
-   else if(live.current.running){accumulator+=dt;while(accumulator>=1/30){tick();accumulator-=1/30}}
+   else if(live.current.running){accumulator+=dt*(sceneOnly?.15:1);while(accumulator>=1/30){tick();accumulator-=1/30}}
    const sea=tideAt(time,cfg.tide,cfg.period),key=[live.current.view,cfg.season,cfg.moisture,cfg.temperature,Math.round(sea*2)].join(':')
    if(key!==lastColor){for(let i=0;i<pos.count;i++){const c={...habitats[i],...climateAt(pos.getX(i),pos.getZ(i),habitats[i].height,cfg)},biome=biomeAt(c.height,c.slope,sea,c);color.set(BIOME_COLORS[biome]);if(live.current.view==='Germination'){const site=seedSite(c,sea);color.set(site.ready?'#6e956f':site.code==='water'?'#5995a1':site.code==='dry'?'#c9a675':site.code==='cold'?'#9398b3':'#a9998d')}else if(live.current.view==='Moisture')color.set('#e5c48b').lerp(new THREE.Color('#397e8d'),c.moisture);else if(live.current.view==='Temperature')color.set('#6e93b8').lerp(new THREE.Color('#e98a62'),c.temperature);else if(live.current.view==='Landscape'&&biome===4)color.lerp(new THREE.Color('#bcab74'),cfg.season*.48);color.toArray(colors,i*3)}terrainGeo.getAttribute('color').needsUpdate=true;lastColor=key}
    terrainMat.wireframe=diagnosticMat.wireframe=live.current.wire;ground.material=live.current.view==='Landscape'?terrainMat:diagnosticMat;ground.visible=!live.current.specimen;water.visible=live.current.view==='Landscape'&&!live.current.wire&&!live.current.specimen;grass.visible=stones.visible=trunks.visible=crowns.visible=live.current.view==='Landscape'&&!live.current.wire
@@ -116,15 +119,15 @@ export default function LivingWorld({layers,solo,active,exhibit,command,film}:{l
    for(let i=0;i<pointsCount;i++){const k=i*3;particlePos[k+1]=height(particlePos[k],particlePos[k+2])<sea?sea+.22:-30}particleGeo.getAttribute('position').needsUpdate=true;particles.visible=live.current.vectors&&live.current.view==='Landscape'&&!live.current.specimen
    for(const a of arrows){const v=velocityAt(a.position.x,a.position.z,time,cfg.current,cfg.direction,cfg.swirl),length=Math.hypot(...v);a.position.y=sea+.5;a.visible=live.current.vectors&&!live.current.specimen&&live.current.view==='Landscape'&&height(a.position.x,a.position.z)<sea&&length>.01;a.setDirection(new THREE.Vector3(v[0],0,v[1]).normalize());a.setLength(Math.max(.1,length*1.4),.7,.4)}
    if(Math.abs(sea-lastRouteSea)>(filming?.04:.5)||cfg.pathCost!==lastPathCost)route(sea)
-   routeGroup.visible=live.current.view==='Landscape'&&!live.current.specimen;crowns.visible=crowns.visible&&!live.current.skeleton;firs.visible=crowns.visible;trunks.count=crowns.count=firs.count=live.current.specimen?Math.min(1,ecology.plants.length):ecology.plants.length;if(live.current.specimen)grass.visible=stones.visible=false;if(filming){const angle=Math.atan2(85,100)+shot.orbit,dist=Math.hypot(85,100);camera.position.set(Math.sin(angle)*dist,72,Math.cos(angle)*dist);controls.target.set(0,5,0)}controls.enabled=!filming&&perspectives.mode==='orbit';if(controls.enabled||filming)controls.update();perspectives.draw(dt,sea);renderer.render(scene,camera);frames++
+   routeGroup.visible=live.current.view==='Landscape'&&!live.current.specimen;crowns.visible=crowns.visible&&!live.current.skeleton;firs.visible=crowns.visible;trunks.count=crowns.count=firs.count=live.current.specimen?Math.min(1,ecology.plants.length):ecology.plants.length;if(live.current.specimen)grass.visible=stones.visible=false;if(filming){const angle=Math.atan2(85,100)+shot.orbit,dist=Math.hypot(85,100);camera.position.set(Math.sin(angle)*dist,72,Math.cos(angle)*dist);controls.target.set(0,5,0)}controls.enabled=!filming&&perspectives.mode==='orbit';if(controls.enabled||filming)controls.update();perspectives.draw(dt,sea);layer?.update(dt,sea);renderer.render(scene,camera);frames++
    if(filming&&film)film.current.rendered={request:shot,canvas:renderer.domElement,time,sea,trees:ecology.plants.length,births:ecology.births,deaths:ecology.deaths,route:routeLength,exposed:reefSites.filter((p,i)=>hash(i,2)<=cfg.reef&&reefSuitable(-p.height,p.temperature,p.slope)&&sea<p.height+1.2).length,radius:0,triangles:renderer.info.render.triangles,rebuilt:0,chunks:0}
    if(now-frameStart>1000){rate=frames*1000/(now-frameStart);frames=0;frameStart=now}
    if(now-lastHud>500){setHud({time,trees:ecology.plants.length,births:ecology.births,deaths:ecology.deaths,sea,coral:reefCount,exposed:reefSites.filter((p,i)=>hash(i,2)<=cfg.reef&&reefSuitable(-p.height,p.temperature,p.slope)&&sea<p.height+1.2).length,route:routeLength,triangles:renderer.info.render.triangles,fps:rate});setJourneyHud(perspectives.hud(sea));lastHud=now
     const canvas=plot.current,c=canvas?.getContext('2d');if(c&&canvas){canvas.width=280;canvas.height=110;c.fillStyle='#f2f1e6';c.fillRect(0,0,280,110);c.strokeStyle='#718957';c.beginPath();history.forEach((v,i)=>{const x=i/179*280,y=100-v/300*90;if(i)c.lineTo(x,y);else c.moveTo(x,y)});c.stroke();c.fillStyle='#53624b';c.font='10px sans-serif';c.fillText('Population / 0–300 plants',8,13)}
    }
   }frame=requestAnimationFrame(animate)
-  return()=>{cancelAnimationFrame(frame);ro.disconnect();perspectives.dispose();controls.dispose();window.removeEventListener('keydown',keys);groundMap.dispose();sun.shadow.dispose();disposeScene(scene);diagnosticMat.dispose();terrainMat.dispose();pathMat.dispose();renderer.dispose();el.removeChild(renderer.domElement);cmd.current=null}
- },[layers,solo,s.resolution,s.relief,s.iterations,s.angle,s.density,reset,exhibit,film])
+  return()=>{cancelAnimationFrame(frame);ro.disconnect();layer?.dispose();perspectives.dispose();controls.dispose();window.removeEventListener('keydown',keys);groundMap.dispose();sun.shadow.dispose();disposeScene(scene);diagnosticMat.dispose();terrainMat.dispose();pathMat.dispose();renderer.dispose();el.removeChild(renderer.domElement);cmd.current=null}
+ },[layers,solo,s.resolution,s.relief,s.iterations,s.angle,s.density,reset,exhibit,film,extension,sceneOnly])
  useEffect(()=>{
   if(!exhibit||!command||command.name==='continue')return
   const name=command.name
@@ -144,6 +147,7 @@ export default function LivingWorld({layers,solo,active,exhibit,command,film}:{l
   setRunning(name==='tide-play'||name==='forest-grow'||name==='forest-hero')
   setReset(v=>v+1)
  },[command,exhibit])
+ if(sceneOnly)return <div className="field-canvas agents-living-canvas" ref={mount}/>
  return <main className="field-study"><header className="sim-header"><div><span className="sim-eyebrow">SESSIONS 3 · 4 · 6 · 7 / HABITAT & LIFE</span><h1>The living coast.</h1><p>Follow a trail from the forest to the tide pools. Watch the world respond.</p></div><div className="sim-status"><span>{running&&active?'Running':'Paused'}</span><strong>{hud.time.toFixed(1)}</strong><span>model seconds</span></div></header>
  <div className="field-layout"><section className="field-scene"><div className="field-toolbar">{['Overview','Forest walk','Reef overlook','Tree specimen'].map(v=><button key={v} onClick={()=>cmd.current?.camera(v)}>{v}</button>)}<button onClick={()=>cmd.current?.save()}>Save frame</button>{!exhibit&&<button aria-pressed={rules} onClick={()=>{setRules(v=>!v);if(!rules&&perspective==='orbit')setView('Germination');else if(view==='Germination')setView('Landscape')}}>{rules?'Hide rules':'Show rules'}</button>}</div>{!exhibit&&<div className="perspective-switch" role="group" aria-label="World perspective"><span>A DIFFERENT POINT OF VIEW</span><button aria-pressed={perspective==='orbit'} onClick={()=>cmd.current?.camera('Overview')}>Whole world</button><button aria-pressed={perspective==='seed'} onClick={()=>cmd.current?.camera('Seed view')}>Be a seed</button><button aria-pressed={perspective==='explore'} onClick={()=>cmd.current?.camera('Explore')}>Walk the forest</button></div>}
  <div className={`perspective-frame ${perspective!=='orbit'?'is-immersive':''}`}><div className="field-canvas" ref={mount}/>{!exhibit&&perspective!=='orbit'&&<>

@@ -1,0 +1,319 @@
+/* Translucent game field kit: warm glass, white controls, unframed scene models. */
+.birthday-app {
+  --hud-ink: #fff9ec;
+  --hud-muted: #eee5d3;
+  --glass: rgba(148, 116, 83, .44);
+  --glass-deep: rgba(83, 67, 51, .48);
+  --line: rgba(255, 246, 221, .28);
+  --hud-shadow: 0 8px 28px #142b2b24;
+  --muted: #6b6b65;
+  --ink: #262b24;
+  position: relative; isolation: isolate; width: 100%; min-height: 100svh;
+  color: var(--hud-ink); background: #b5c8c4; overflow: hidden;
+  font: 12px/1.45 'Avenir Next', Avenir, 'Trebuchet MS', sans-serif;
+}
+.birthday-app * { box-sizing: border-box; }
+.birthday-app button, .birthday-app input, .birthday-app textarea { font: inherit; }
+.birthday-app button { color: inherit; border: 0; background: none; cursor: pointer; touch-action: manipulation; line-height: 1.3; }
+.birthday-app button:disabled { opacity: .4; cursor: default; }
+.birthday-app button, .birthday-app a { transition: background .16s, opacity .16s, transform .16s; }
+.birthday-app :focus-visible { outline: 2px solid #fff8df; outline-offset: 3px; }
+.birthday-app a { color: inherit; text-decoration: none; }
+.birthday-app h1, .birthday-app h2, .birthday-app p, .birthday-app figure { margin: 0; }
+.birthday-app h1, .birthday-app h2 { font-family: inherit; font-weight: 700; }
+.birthday-app .hud-icon { width: 21px; height: 21px; display: block; flex: none; color: var(--hud-ink); }
+.birthday-atlas, .birthday-bay { height: 100svh; min-height: 480px; }
+.birthday-globe-wrap, .birthday-bay-canvas { position: absolute; inset: 0; }
+.birthday-globe { height: 100%; position: relative; overflow: hidden; }
+.birthday-globe canvas, .birthday-bay-canvas canvas { width: 100%; height: 100%; display: block; touch-action: none; }
+/* The landscape remains visible through every HUD surface. */
+.game-status-strip, .game-journey-nav, .game-view-rail .hud-tool,
+.game-inspector, .game-discovery-inventory, .game-inventory, .game-object-tray,
+.month-tray, .birthday-toast {
+  background: var(--glass); border: 1px solid #fff9e71a; border-radius: 5px;
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: var(--hud-shadow);
+}
+.game-hud-header { position: absolute; inset: 20px 24px auto; z-index: 12; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; pointer-events: none; }
+.game-hud-header > * { pointer-events: auto; }
+.game-status-strip { display: flex; height: 44px; align-items: center; gap: 12px; padding: 4px 10px 4px 5px; }
+.birthday-app .game-day-medallion { display: grid; place-items: center; width: 34px; height: 34px; color: var(--hud-ink); background: #fff8e014; border-right: 1px solid var(--line); border-radius: 2px; }
+.game-place-title { white-space: nowrap; }
+.game-place-title h1 { font-size: 11px; letter-spacing: .09em; text-transform: uppercase; line-height: 1.25; }
+.game-place-title small { display: block; font-size: 7px; letter-spacing: .09em; margin-top: 2px; color: var(--hud-muted); text-transform: uppercase; }
+.game-transport { display: flex; border-left: 1px solid var(--line); padding-left: 6px; gap: 1px; }
+.birthday-app .hud-tool { width: 31px; height: 31px; display: grid; place-items: center; padding: 6px; }
+.birthday-app .hud-tool:hover { background: #fff6dc26; }
+.game-memory-count { display: flex; align-items: center; gap: 5px; padding-left: 8px; border-left: 1px solid var(--line); }
+.game-memory-count b { font-size: 12px; font-weight: 600; }
+.game-memory-count small { font-size: 8px; opacity: .7; }
+.game-memory-count .hud-icon { width: 16px; height: 16px; }
+.game-journey-nav { display: flex; gap: 3px; padding: 4px; }
+.game-journey-nav button { display: flex; align-items: center; gap: 7px; padding: 8px 10px; border-radius: 2px; font-size: 9px; text-transform: uppercase; letter-spacing: .07em; }
+.game-journey-nav button[aria-current=page] { background: #fff4d625; box-shadow: inset 0 -2px #fff5dd; }
+.game-journey-nav button:hover { background: #fff4d632; }
+.game-journey-nav .hud-icon { width: 18px; height: 18px; }
+.game-view-rail { position: absolute; top: 90px; right: 24px; z-index: 6; display: flex; flex-direction: column; gap: 5px; }
+.birthday-app .game-view-rail .hud-tool { width: 36px; height: 36px; }
+.game-view-rail .hud-tool[aria-pressed=true] { background: #c5b79077; box-shadow: inset 2px 0 #fff9e7; }
+.game-view-rail .hud-tool:last-child { margin-top: 7px; }
+.birthday-app [data-tip] { position: relative; }
+.birthday-app [data-tip]::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); padding: 5px 8px; background: var(--glass-deep); color: #fff9ec; font-size: 9px; white-space: nowrap; border-radius: 2px; opacity: 0; pointer-events: none; z-index: 40; }
+.birthday-app [data-tip]:hover::after, .birthday-app [data-tip]:focus-visible::after { opacity: 1; }
+.game-view-rail [data-tip]::after { left: auto; right: calc(100% + 7px); bottom: 7px; transform: none; }
+/* Model selection mirrors a game inventory: a small detail pane beside a grid. */
+.game-discovery-menu { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); z-index: 10; display: grid; grid-template-columns: 170px minmax(0, 1fr); align-items: start; gap: 8px; width: 594px; max-width: calc(100% - 88px); animation: hud-arrive .18s ease-out; }
+.game-inspector { position: absolute; left: 24px; top: 140px; width: 205px; z-index: 7; }
+.game-discovery-menu .game-inspector { position: relative; left: auto; top: auto; width: 100%; }
+.game-item-heading { display: flex; flex-direction: column; text-align: center; padding: 15px 12px 0; }
+.game-item-heading h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; line-height: 1.4; }
+.game-item-heading > small { font-size: 8px; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 6px; }
+.game-model-preview { display: grid; place-items: center; width: 100%; height: 114px; }
+.game-model-preview img { width: 125px; height: 125px; object-fit: contain; filter: drop-shadow(0 5px 4px #312c3735); }
+.game-item-body { padding: 5px 14px 14px; max-height: calc(100svh - 370px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #fff5dc transparent; }
+.item-observation { font-size: 10px; font-weight: 500; line-height: 1.5; margin: 13px 0 10px!important; }
+.birthday-app .panel-close { position: absolute; top: 7px; right: 7px; z-index: 2; width: 25px; height: 25px; display: grid; place-items: center; padding: 3px; border-radius: 3px; color: white; }
+.panel-close:hover { background: #fff7e733; }
+.panel-close .hud-icon { width: 16px; height: 16px; }
+.game-discovery-inventory { padding: 10px; position: relative; }
+.game-kit-heading { display: flex; align-items: center; gap: 12px; padding: 2px 28px 9px 4px; }
+.game-kit-heading h2 { font-size: 10px; text-transform: uppercase; letter-spacing: .12em; flex: 1; }
+.game-kit-heading > span { font-size: 9px; opacity: .85; }
+.game-kit-categories { display: flex; align-items: center; gap: 2px; padding: 4px; background: #fff1d41c; border-bottom: 1px solid var(--line); margin: 0 -2px 7px; }
+.game-kit-categories > span { display: flex; align-items: center; gap: 7px; flex: 1; font-size: 9px; text-transform: uppercase; letter-spacing: .05em; }
+.game-kit-categories button { padding: 5px 10px; border-left: 1px solid var(--line); }
+.game-kit-categories button:hover { background: #fff5da26; }
+.game-kit-categories .hud-icon { width: 20px; height: 20px; }
+.game-discovery-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; overflow-y: auto; max-height: calc(100svh - 310px); scrollbar-width: thin; scrollbar-color: white transparent; padding-right: 4px; }
+.game-discovery-grid button { min-width: 0; position: relative; display: flex; align-items: center; flex-direction: column; padding: 5px 3px 8px; border: 1px solid transparent; border-radius: 2px; background: #fff5d810; }
+.game-discovery-grid button:hover { background: #fff5d82b; }
+.game-discovery-grid button[aria-pressed=true] { background: #fff2ca40; border-color: #fff9e6d9; }
+.game-discovery-grid img { width: 100%; height: 82px; object-fit: contain; filter: drop-shadow(0 5px 3px #2b332b38); transition: transform .16s; }
+.game-discovery-grid button:hover img { transform: translateY(-2px); }
+.game-discovery-grid button > span { font-size: 8px; text-transform: uppercase; font-weight: 600; letter-spacing: .05em; }
+.inventory-collected { position: absolute; top: 4px; right: 5px; }
+.inventory-collected .hud-icon { width: 11px; height: 11px; }
+.game-fact { margin: 11px 0; font-size: 10px; color: var(--hud-muted); }
+.birthday-app summary { cursor: pointer; list-style: none; font-size: 9px; }
+.birthday-app summary::after { content: ' +'; }
+.birthday-app details[open] > summary::after { content: ' −'; }
+.birthday-app details p { margin-top: 8px; line-height: 1.6; }
+.game-fact a { display: inline-block; border-bottom: 1px solid var(--line); font-size: 9px; margin-top: 8px; }
+.birthday-app .game-action { display: flex; align-items: center; justify-content: center; gap: 7px; width: 100%; min-height: 30px; padding: 7px 9px; border: 1px solid #fff9e790; border-radius: 3px; background: #f3d9a62e; color: #fffbea; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.birthday-app .game-action:hover { background: #f3d9a65e; }
+.game-action .hud-icon { width: 15px; height: 15px; }
+.birthday-app .game-text-action { display: flex; align-items: center; justify-content: center; gap: 7px; padding: 8px 0 0; width: 100%; font-size: 9px; }
+.game-text-action:hover { text-decoration: underline; text-underline-offset: 3px; }
+.game-text-action .hud-icon { width: 14px; height: 14px; }
+.game-quiet { font-size: 9px!important; color: var(--hud-muted); line-height: 1.5!important; margin-top: 13px!important; }
+/* Small quick slots, with no round frames or opaque white plates. */
+.game-dock { position: absolute; bottom: 27px; left: 50%; transform: translateX(-50%); max-width: calc(100% - 32px); z-index: 9; }
+.game-dock-tabs { display: flex; align-items: center; gap: 4px; margin-bottom: 6px; }
+.game-dock-tabs button { display: flex; align-items: center; gap: 6px; min-height: 29px; padding: 5px 9px; color: #fffbea; font-size: 9px; background: #5b594733; border-radius: 3px; text-shadow: 0 1px 3px #24383690; }
+.game-dock-tabs button[aria-pressed=true] { background: #c3ad7c55; box-shadow: inset 0 -2px #fff7de; }
+.game-dock-tabs .hud-icon { width: 18px; height: 18px; }
+.game-object-tray { display: flex; align-items: center; justify-content: center; gap: 5px; padding: 6px; }
+.birthday-app .game-object-slot { width: 51px; height: 49px; display: grid; place-items: center; padding: 0; position: relative; border-radius: 3px; border: 1px solid #fff8e740; background: #fff8e715; }
+.game-object-slot img { width: 51px; height: 49px; object-fit: contain; filter: drop-shadow(0 3px 2px #29383345); transition: transform .16s; }
+.game-object-slot[aria-pressed=true] { background: #f6e4b74a; border-color: #fffaf0!important; box-shadow: inset 0 -2px #fff9e7; }
+.game-object-slot:hover img { transform: translateY(-2px); }
+.collected-mark { position: absolute; bottom: 2px; right: 2px; }
+.collected-mark .hud-icon { width: 9px; height: 9px; }
+.shutter-divider { width: 1px; height: 30px; background: var(--line); margin: 0 3px; }
+.birthday-app .game-shutter { width: 40px; height: 46px; display: grid; place-items: center; border-radius: 3px; background: #fff5d819; }
+.game-shutter:hover { background: #fff5d849; }
+.game-behavior { position: absolute; bottom: calc(100% + 12px); left: 0; right: 0; text-align: center; white-space: nowrap; color: #fff9ec; font-size: 12px; text-shadow: 0 1px 4px #173836; pointer-events: none; }
+.game-scene-hint { position: absolute; bottom: 7px; left: 0; right: 0; text-align: center; font-size: 8px; letter-spacing: .04em; color: #fff9eac9; text-shadow: 0 1px 4px #264042; pointer-events: none; z-index: 2; }
+.birthday-app .bay-discovery-pin { position: absolute; left: 0; top: 0; background: #62574160; color: #fff9ec; padding: 4px 8px; border: 1px solid #fff7e141; border-radius: 3px; font-size: 10px; backdrop-filter: blur(6px); }
+.has-panel .bay-discovery-pin { opacity: 0; pointer-events: none; }
+/* Temporary translucent notebook / environment settings. */
+.game-inventory { position: absolute; z-index: 10; left: 50%; bottom: 142px; transform: translateX(-50%); padding: 20px; max-height: calc(100svh - 230px); max-width: calc(100% - 40px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #fff5df transparent; animation: hud-arrive .18s ease-out; }
+.game-panel-title { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.game-panel-title h2 { flex: 1; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.game-panel-title > span { font-size: 10px; margin-right: 20px; }
+.field-notebook { width: 440px; }
+.notebook-photos { display: flex; gap: 7px; overflow-x: auto; padding: 3px 0 9px; }
+.notebook-photos button { width: 65px; flex: none; padding: 4px; border: 1px solid transparent; background: #fff5dd20; }
+.notebook-photos button[aria-pressed=true] { border-color: #fff4d5; }
+.notebook-photos img { width: 55px; height: 42px; object-fit: cover; }
+.notebook-photos span { display: block; font-size: 9px; margin-top: 3px; }
+.notebook-entry { display: grid; grid-template-columns: 35% 1fr; gap: 7px 12px; margin: 12px 0 16px; }
+.notebook-entry > img { width: 100%; height: 112px; object-fit: cover; grid-row: 1/4; border: 3px solid #fff5df50; }
+.notebook-entry label { font-size: 11px; }
+.notebook-entry small { font-size: 8px; opacity: .8; }
+.birthday-app textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-radius: 3px; color: #fff9ec; background: #4b41352b; padding: 9px; min-height: 75px; font-size: 12px; line-height: 1.5; }
+.birthday-app textarea::placeholder { color: #fff4dcc0; }
+.notebook-empty { text-align: center; padding: 8px 0 16px; }
+.notebook-empty > img { width: 115px; height: 100px; object-fit: contain; display: block; margin: 0 auto 8px; }
+.water-controls { width: 280px; }
+.water-controls label { display: block; font-size: 11px; margin-top: 20px; }
+.water-controls output { float: right; font-size: 10px; font-variant-numeric: tabular-nums; }
+.birthday-app input[type=range] { appearance: none; width: 100%; height: 4px; background: #fff7e549; border-radius: 1px; display: block; margin: 16px 0 9px; cursor: pointer; }
+.birthday-app input[type=range]::-webkit-slider-thumb { appearance: none; width: 12px; height: 17px; background: #fff9e9; border-radius: 1px; }
+.birthday-app input[type=range]::-moz-range-thumb { width: 12px; height: 17px; border: 0; background: #fff9e9; border-radius: 1px; }
+.range-ends { display: flex; justify-content: space-between; font-size: 8px; opacity: .85; }
+.water-controls > p { font-size: 10px; margin: 20px 0; }
+.water-controls details, .map-notes details { font-size: 10px; border-top: 1px solid var(--line); padding-top: 12px; }
+.birthday-render-error { position: absolute; inset: 45% 15% auto; padding: 20px; background: #564b3ce8; z-index: 20; text-align: center; }
+/* Atlas shares the same glass and white controls. */
+.atlas-caption { position: absolute; top: 90px; left: 28px; color: #fff9e8; text-shadow: 0 1px 4px #29413b; pointer-events: none; }
+.atlas-caption > span { display: block; font-size: 13px; letter-spacing: .07em; text-transform: uppercase; }
+.atlas-caption > small { font-size: 9px; }
+.institution-inspector { top: 155px; }
+.institution-inspector .game-item-body { max-height: calc(100svh - 405px); }
+.birthday-animal-list { margin-bottom: 14px; }
+.birthday-animal { display: grid; grid-template-columns: 1fr auto; gap: 5px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.birthday-animal b { font-size: 12px; }
+.birthday-animal small { display: block; font-size: 9px; opacity: .8; }
+.birthday-animal > a { align-self: center; font-size: 9px; border-bottom: 1px solid var(--line); }
+.birthday-animal details { grid-column: 1/-1; font-size: 10px; }
+.month-tray { display: flex; gap: 3px; padding: 7px; }
+.month-tray button { width: 37px; height: 35px; position: relative; border-radius: 2px; font-size: 10px; text-transform: uppercase; }
+.month-tray button[aria-pressed=true] { background: #fff2d440; box-shadow: inset 0 -2px #fff9e7; }
+.month-tray button:hover { background: #fff5dd20; }
+.month-tray i { display: block; width: 3px; height: 3px; margin: 4px auto 0; border-radius: 50%; }
+.month-tray .has-birthday { background: #fff3c4; }
+.birthday-pin { position: absolute; left: 0; top: 0!important; z-index: 2; background: #6658409c!important; color: #fff9ec!important; border: 1px solid #fff7de59!important; border-radius: 3px!important; padding: 4px 7px!important; min-width: 30px; min-height: 24px; backdrop-filter: blur(8px); }
+.birthday-pin b { font-size: 9px; }
+.birthday-pin.lit { background: #b6995ba1!important; box-shadow: 0 0 12px #efd78e60; }
+.birthday-pin.selected { outline: 1px solid #fff8e4; outline-offset: 2px; z-index: 4; }
+.birthday-pin[hidden], .birthday-pin-leaders, .regional-label { display: none; }
+.atlas-inventory { width: 580px; }
+.institution-inventory-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 5px; }
+.institution-inventory-grid button { position: relative; padding: 8px 5px; background: #fff1d414; border: 1px solid transparent; border-radius: 2px; }
+.institution-inventory-grid button:hover, .institution-inventory-grid button[aria-pressed=true] { background: #fff1d435; border-color: #fff6db90; }
+.institution-inventory-grid img { display: block; width: 110px; max-width: 100%; height: 84px; object-fit: contain; margin: auto; }
+.institution-inventory-grid b { display: block; font-size: 9px; font-weight: 500; }
+.institution-inventory-grid small { font-size: 8px; opacity: .8; }
+.institution-inventory-grid i { position: absolute; top: 7px; right: 7px; width: 5px; height: 5px; border-radius: 50%; background: #fff1b8; }
+.map-notes { width: 300px; font-size: 11px; }
+.map-notes dl { margin: 18px 0; }
+.map-notes dl > div { display: flex; justify-content: space-between; padding: 5px 0; }
+.map-notes dd { margin: 0; }
+.birthday-toast { position: fixed; z-index: 25; top: 78px; left: 50%; transform: translateX(-50%); max-width: calc(100% - 38px); padding: 9px 12px; display: flex; align-items: center; gap: 12px; font-size: 10px; }
+.birthday-toast .hud-icon { width: 14px; height: 14px; }
+@keyframes hud-arrive { from { opacity: 0; translate: 0 5px; } to { opacity: 1; translate: 0 0; } }
+@media (min-width: 1400px) { .game-discovery-menu { width: 680px; grid-template-columns: 190px 1fr; } .game-discovery-grid img { height: 100px; } .game-model-preview { height: 140px; } .game-model-preview img { width: 150px; height: 150px; } }
+@media (max-width: 850px) {
+  .game-hud-header { inset: 13px 16px auto; gap: 8px; }
+  .game-journey-nav button { padding: 8px; } .game-journey-nav button span, .game-memory-count small { display: none; }
+  .game-status-strip { gap: 7px; } .game-view-rail { right: 16px; top: 78px; }
+  .game-discovery-menu { max-width: calc(100% - 60px); grid-template-columns: 150px minmax(0,1fr); gap: 7px; }
+  .game-discovery-grid img { height: 75px; } .game-item-body { padding: 5px 12px 12px; }
+  .game-inspector { left: 16px; width: 185px; }
+}
+@media (max-width: 600px) {
+  .game-hud-header { inset: 10px 12px auto; gap: 6px; } .game-status-strip { gap: 6px; padding-right: 7px; height: 39px; }
+  .game-place-title h1 { font-size: 9px; } .game-place-title small { font-size: 6px; }
+  .game-transport { padding-left: 3px; } .game-transport .hud-tool { width: 25px; padding: 5px; } .game-memory-count { padding-left: 5px; }
+  .birthday-app .game-day-medallion { width: 27px; height: 29px; } .game-journey-nav button { padding: 6px; }
+  .game-journey-nav .hud-icon { width: 16px; height: 16px; }
+  .game-view-rail { right: 12px; top: 67px; } .birthday-app .game-view-rail .hud-tool { width: 30px; height: 30px; }
+  .game-discovery-menu { max-width: calc(100% - 28px); grid-template-columns: 125px minmax(0,1fr); gap: 5px; top: 45%; }
+  .game-discovery-inventory { padding: 7px; } .game-discovery-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3px; max-height: calc(100svh - 300px); }
+  .game-discovery-grid img { height: 61px; } .game-discovery-grid button { padding-bottom: 5px; }
+  .game-kit-heading h2 { font-size: 8px; } .game-kit-heading > span { display: none; }
+  .game-kit-categories > span { font-size: 8px; gap: 4px; } .game-kit-categories button { padding: 4px 5px; }
+  .game-kit-categories .hud-icon { width: 16px; height: 16px; }
+  .game-item-heading { padding: 12px 8px 0; } .game-item-heading h2 { font-size: 10px; }
+  .game-model-preview { height: 90px; } .game-model-preview img { width: 96px; height: 96px; }
+  .game-item-body { padding: 4px 10px 11px; max-height: calc(100svh - 350px); }
+  .item-observation { font-size: 9px; } .birthday-app .game-action { font-size: 8px; padding: 6px 4px; gap: 4px; }
+  .game-object-tray { gap: 3px; padding: 5px; } .birthday-app .game-object-slot { width: 39px; height: 40px; } .game-object-slot img { width: 40px; height: 40px; }
+  .birthday-app .game-shutter { width: 30px; height: 40px; } .shutter-divider { margin: 0 1px; }
+  .game-dock-tabs button { font-size: 8px; padding: 4px 7px; } .game-behavior { white-space: normal; font-size: 10px; }
+  .game-inventory { padding: 16px; bottom: 135px; max-height: calc(100svh - 215px); }
+  .month-tray { display: grid; grid-template-columns: repeat(6,1fr); gap: 2px; } .month-tray button { width: 39px; height: 27px; }
+  .institution-inventory-grid { grid-template-columns: repeat(3,1fr); } .institution-inventory-grid img { width: 70px; height: 60px; }
+  .atlas-caption { top: 76px; left: 18px; } .institution-inspector { top: 133px; width: 170px; }
+  .institution-inspector .game-item-body { max-height: calc(100svh - 365px); }
+}
+@media (max-width: 390px) { .game-memory-count { display: none; } .birthday-app .game-object-slot { width: 34px; height: 37px; } .game-object-slot img { width: 36px; height: 37px; } .notebook-entry { grid-template-columns: 1fr; } .notebook-entry > img { display: none; } }
+@media (prefers-reduced-motion: reduce) { .birthday-app * { animation: none!important; transition: none!important; } }
+/* A single postcard object; the surrounding tools belong to the same game HUD. */
+.birthday-card { background: #536f69; min-height: 100svh; overflow: clip; }
+.birthday-card-layout { position: relative; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 96px 28px 32px; gap: 25px; }
+.postcard-backdrop { position: absolute; inset: 0; background-position: center; background-size: cover; filter: blur(24px) brightness(.62) saturate(.6); opacity: .65; z-index: -1; pointer-events: none; }
+.postcard-keepsake { position: relative; width: min(1100px, 100%, calc((100svh - 220px) * 1.413)); transform: rotate(-.8deg); box-shadow: 0 2px 0 #d6c6a2, 0 5px 0 #b6a88b, 0 20px 45px #152f3655; background: #eee3ca; border-radius: 2px; }
+.postcard-keepsake canvas { display: block; width: 100%; height: auto; border-radius: 2px; }
+.postcard-accessible-copy { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.postcard-toolbar { display: flex; align-items: center; gap: 0; position: relative; z-index: 5; border: 1px solid var(--line); border-radius: 5px; background: var(--glass); backdrop-filter: blur(14px); box-shadow: var(--hud-shadow); }
+.postcard-toolbar button, .postcard-toolbar summary, .postcard-portrait-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 43px; padding: 10px 16px; cursor: pointer; font-size: 11px; }
+.postcard-toolbar .hud-icon { width: 19px; height: 19px; }
+.postcard-editor summary { list-style: none; }
+.postcard-editor summary::-webkit-details-marker { display: none; }
+.postcard-toolbar summary:hover, .postcard-toolbar button:hover, .postcard-portrait-toggle:hover { background: #fff4da22; }
+.postcard-portrait-toggle { border-inline: 1px solid var(--line); }
+.postcard-portrait-toggle input { accent-color: #879c7e; width: 12px; height: 12px; }
+.postcard-edit-panel { position: absolute; bottom: calc(100% + 14px); left: 0; width: min(380px, calc(100vw - 42px)); padding: 22px; background: rgba(91,78,59,.88); border: 1px solid var(--line); border-radius: 5px; backdrop-filter: blur(18px); box-shadow: 0 10px 35px #182d3340; }
+.postcard-edit-panel label { display: block; font-size: 11px; margin-bottom: 12px; }
+.postcard-edit-panel textarea { width: 100%; min-height: 145px; resize: vertical; border: 1px solid var(--line); border-radius: 2px; background: #fff6df10; color: var(--hud-ink); padding: 12px; line-height: 1.6; }
+.postcard-edit-panel .game-text-action { margin-top: 8px; padding: 0; min-height: 25px; }
+.postcard-caption { color: #fff8e8bb; font-size: 10px; letter-spacing: .02em; }
+@media (max-width: 850px) {
+ .birthday-card-layout { padding: 86px 21px 30px; gap: 23px; }
+ .postcard-keepsake { width: 100%; }
+ .postcard-toolbar button, .postcard-toolbar summary, .postcard-portrait-toggle { font-size: 10px; padding: 9px 12px; gap: 6px; }
+}
+@media (max-width: 440px) {
+ .birthday-card-layout { padding-inline: 14px; }
+ .postcard-toolbar button, .postcard-toolbar summary, .postcard-portrait-toggle { padding: 8px; font-size: 9px; }
+ .postcard-toolbar .hud-icon { width: 16px; height: 16px; }
+ .postcard-portrait-toggle .hud-icon { display: none; }
+}
+
+
+/* One small weather instrument, using the existing translucent field kit. */
+.birthday-app .light-controls { left:24px; top:80px; bottom:auto; transform:none; width:276px; max-height:calc(100svh - 240px); background:rgba(55,65,63,.69); }
+.bay-weather-choices { display:flex; gap:4px; margin-top:18px; }
+.bay-weather-choices button { flex:1; padding:8px 4px; border:1px solid var(--line); border-radius:2px; font-size:10px; }
+.bay-weather-choices button[aria-pressed=true] { background:#fff8e529; border-color:#fff9e6aa; }
+.light-controls .bay-light-reading { font-size:10px; margin:16px 0; font-variant-numeric:tabular-nums; }
+.light-controls details p { margin:10px 0; line-height:1.5; }
+@media(max-width:640px) { .birthday-app .light-controls { left:12px; top:110px; max-height:calc(100svh - 265px); } }
+
+/* A small field lens, using the same warm transparent material as the kit. */
+.habitat-controls { left:24px; top:82px; bottom:auto; transform:none; width:300px; max-height:calc(100svh - 210px); }
+.habitat-controls .habitat-chain { margin:10px 0 16px; font-size:10px; opacity:.85; }
+.habitat-readings { display:flex; justify-content:space-between; border-block:1px solid var(--line); padding:10px 0; font-size:10px; }
+.habitat-readings b { display:block; font-size:20px; font-weight:500; }
+.habitat-layers,.habitat-actions { display:flex; gap:6px; margin-top:18px; }
+.habitat-layers button,.habitat-actions button { flex:1; padding:8px 4px; border:1px solid var(--line); border-radius:3px; font-size:10px; }
+.habitat-layers button[aria-pressed=true],.habitat-comparison button[aria-pressed=true] { background:#fff9e329; border-color:#fff8dfaa; }
+.habitat-controls .habitat-reason { min-height:30px; font-size:11px; margin:12px 0; }
+.habitat-comparison { margin:16px 0; display:grid; gap:7px; }
+.habitat-comparison button { display:flex; justify-content:space-between; align-items:center; padding:10px; border:1px solid var(--line); text-align:left; }
+.habitat-comparison strong { font-size:11px; }.habitat-comparison span,.habitat-comparison small { font-size:9px; }
+.habitat-controls details { margin-top:18px; }
+@media(max-width:650px){.habitat-controls{left:12px;top:100px;width:270px;max-height:calc(100svh - 245px)}}
+
+.habitat-controls { padding:16px 18px; max-height:calc(100svh - 195px); }
+.habitat-controls .game-panel-title { margin-bottom:8px; padding-bottom:7px; }
+.habitat-controls .habitat-chain { margin:7px 0 10px; }
+.habitat-controls label { margin-top:11px; }
+.habitat-controls .habitat-reason { margin:8px 0; min-height:26px; }
+.habitat-controls .habitat-comparison { margin-top:9px; }
+/* Keep the caption below the painted landmark instead of across its facade. */
+.birthday-app .regional-sign { margin-top:22px; }
+
+.habitat-seed{display:flex;align-items:center;gap:8px;margin:12px 0 4px}.habitat-seed label{margin:0;white-space:nowrap}.habitat-seed input{width:82px;color:inherit;background:#fff4d51c;border:1px solid #fff4d54a;padding:5px}.habitat-seed button{color:inherit;background:#fff4d524;border:1px solid #fff4d550;padding:6px 10px}.habitat-origin{display:block;font-size:10px;opacity:.8;margin:8px 0}.habitat-controls{max-height:calc(100vh - 200px);overflow-y:auto}
+
+.live-observation{position:absolute;z-index:14;left:50%;top:12%;transform:translateX(-50%);width:min(640px,90vw);padding:20px}.live-observation iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#24454a}.live-observation p{font-size:12px}.live-observation .game-action{width:100%}
+
+/* One compact field instrument; the landscape remains the main screen. */
+.habitat-workshop[hidden]{display:none!important}
+.habitat-workshop{width:330px;left:24px;top:80px;z-index:24}
+.habitat-workshop fieldset{border:0;padding:0;margin:12px 0;min-width:0}
+.habitat-workshop fieldset:disabled{opacity:.6}
+.habitat-workshop legend{font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-top:12px}
+.workshop-intro,.workshop-progress{font-size:11px;line-height:1.5;margin:6px 0 12px}
+.workshop-progress{color:#fff2cd;min-height:18px}
+.workshop-steps{display:flex;justify-content:space-between;border-bottom:1px solid #fff3d842;padding:9px 0;font-size:11px}
+.workshop-steps span{opacity:.55}.workshop-steps [data-done=true]{opacity:1;color:#fff1bc}
+.workshop-zones{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+.workshop-zones button,.habitat-workshop fieldset>button{border:1px solid #fff4d54a;padding:6px 9px;font-size:10px}
+.workshop-zones [aria-pressed=true]{background:#fff4d52c}
+.coast-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.coast-pair figure{margin:0}.coast-pair img{width:100%;display:block;border:3px solid #f8edd9}.coast-pair figcaption{font-size:10px;padding:5px 0}
+.workshop-result p{font-size:11px;line-height:1.5}.workshop-result dl{font-size:10px}.workshop-result dl>div{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #ffffff20}.workshop-result dd{margin:0;font-variant-numeric:tabular-nums}
+.habitat-workshop .habitat-actions{display:flex;gap:6px}.habitat-workshop .habitat-actions button{flex:1;font-size:11px;padding:9px 6px}
+.habitat-workshop button:disabled{opacity:.4;cursor:default}
+@media(max-width:650px){.habitat-workshop{left:12px;top:100px;width:min(310px,calc(100vw - 24px));max-height:calc(100svh - 235px)}}

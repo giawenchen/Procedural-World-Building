@@ -1,0 +1,24 @@
+# Seattle volume and brushwork study — revision 3
+
+The user rejected revision 2 as too close to a simple icon. The new scope is one Seattle study, not another batch. Its aim is to restore roof and cornice thickness, recessed glazing, a structurally readable entrance deck, overlapping foliage and material-directed brushwork while keeping broad painted value groups.
+
+The original garden-tram and cozy-shop images were supplied directly; the rejected simplified image was not used as a generation anchor. Built-in image generation, transparent background. Saved at `app/public/birthday/institution-art-v3/seattle-aquarium.png`. The app uses it for Seattle only; nine other locations retain v2 pending a style decision. User acceptance has not been obtained.
+
+Observed difference from v2: longer hall proportions, eave/contact shadows, recessed window interiors, branching foliage and locally detailed entrance. There is more surface texture than in the shop reference, so this remains a candidate rather than a claimed exact match. Interior silhouettes are invented illustration, not verified exhibits. Architecture research remains in `aquarium-reference-brief.md`.
+
+Generated source: `/Users/dc/.codex/generated_images/01a06f2e-b0da-7c60-84a4-2c397313b56b/exec-1c0bb22a-4e82-421c-8aab-29404488ff48.png`.
+
+## Exact prompt
+
+Create a single Seattle Aquarium Pier 59 building illustration for a painterly 3D exploration game. The two attached images are DIRECT STYLE REFERENCES. Study their visual construction carefully: the tram has substantial body thickness, recessed window openings revealing interior seats, overlapping climbing foliage, a shaped roof, readable cast shadows and an asymmetrical plant silhouette. The shop has real eave thickness, recessed dark window cavities, a structural wooden entrance, roof and awning planes, and large calm walls against locally detailed windows. Match that level of stylization and intermediate detail. It should look like a hand-painted game environment prop from that art direction, not a simplified icon or a realistic architectural rendering.
+
+SUBJECT: Seattle Aquarium's Pier 59 hall. A long low waterfront building with warm dark-brown timber cladding, a raised shallow arched false-front parapet at the front, olive-ochre cornice trim, a small cream oval Pier 59 medallion, broad tall green-blue glazing on the lower facade, a long gray/slate roof receding behind toward the right. Include a real visible short timber entrance deck, two simple railings defining its depth, and four chunky support posts beneath the deck. Preserve the long hall silhouette; do not compress it into a cute squat cottage. Medallion can be blank; no writing needed.
+
+STYLE AND FORM: Three-quarter elevated orthographic-like view, front and RIGHT side visible. Clear shape hierarchy: one long main hall, one raised front parapet, inset glazing, small entrance deck. Model painted volumes with crisp decisive plane changes, warm sunlit front planes and cooler plum/teal side planes. Eaves and sill cast a broad visible shape of shadow. Windows are dark recessed openings with a few structural mullions and quiet interior silhouettes, not stickers pasted onto a wall. A few selected horizontal cladding strokes indicate timber direction; broad walls remain calm. Do not draw every plank. Roof has one or two broad bands and subtle broken paint marks, not shingles. Railings are structurally plausible but sparse, no tiny fussy lattice.
+
+BRUSHWORK: Reference-quality gouache-like brushwork follows the geometry. Broken strokes at selected edges, local hue variation within a plane, flat-to-dry-brush transitions, roughly blocked-in contact shadows. Do not put the same diagonal highlight brush on every surface. No uniform noise overlay or canvas texture, no smooth airbrush shading. Most edges are firm with occasional brush breakup. Rich muted cedar brown, warm cream, olive ochre, green-blue glass, slate roofs; foliage with lively turquoise-green and sage accents as in the tram reference, not monochrome gray-green. The material differences must be readable.
+
+A small asymmetrical coastal tree to one side: branching pale trunk visibly peeks through several overlapping foliage clumps, some flat edges and gaps, clear lighter tops and darker undersides, a few distinct leaf dabs. Two small loose plant clumps partly overlap the deck edge, nothing on roof. A small irregular sand-and-timber ground patch grounds the building without dominating.
+
+Composition: complete standalone prop centered, generous transparent margin, true transparent background, no title, no frame. A coherent in-world building, not a badge, sticker, logo, emoji, children's clipart, plastic toy, photoreal image, miniature dollhouse or ultra-detailed render. No glowing aura. Keep the visual richness of the supplied tram/shop references. No copied tram or shop content.
+
