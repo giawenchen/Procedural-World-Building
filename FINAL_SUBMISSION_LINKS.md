@@ -2,7 +2,15 @@
 
 ## Public links
 
-- Website: <https://procedural-world-building.vercel.app/>
+- Main studio: <https://procedural-world-building.vercel.app/>
+- Birthday Atlas: <https://procedural-world-building.vercel.app/?birthdays=1>
+- Compare Experiments: <https://procedural-world-building.vercel.app/?experiments=1>
+- Exhibition: <https://procedural-world-building.vercel.app/?exhibition=1>
+- Living Coast: <https://procedural-world-building.vercel.app/?workspace=living&spin=0>
+- Procedural Shore Study: <https://procedural-world-building.vercel.app/?shorestudy=1>
+- Bay / Waterline Study: <https://procedural-world-building.vercel.app/?baystudy=1>
+- Agents and Ecosystems: <https://procedural-world-building.vercel.app/?agents=1>
+- Course Film: <https://procedural-world-building.vercel.app/?atlasfilm=1>
 - GitHub repository: <https://github.com/giawenchen/Procedural-World-Building>
 
 ## Table of contents
@@ -16,7 +24,7 @@
 
 ## What to open
 
-The landing page is the final route. The Birthday Atlas route can be opened with [`?birthdays=1`](https://procedural-world-building.vercel.app/?birthdays=1). The procedural shore study can be opened with [`?shorestudy=1`](https://procedural-world-building.vercel.app/?shorestudy=1). These routes share the same seeded habitat data and visual language, while exposing different views of the project.
+Each link opens a different playable route. The Birthday Atlas is the narrative habitat journey; Compare Experiments exposes controlled procedural comparisons; Exhibition is the short presentation route; Living Coast exposes biomes, tides and life; Shore Study and Bay Study focus on waterline, seasonal vegetation and underwater depth; Agents exposes the ecosystem simulation; and Course Film provides the guided overview. These routes share the same seeded world systems while exposing different views of the project.
 
 ## Procedural content
 
