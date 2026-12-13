@@ -8,7 +8,7 @@ The coastal habitat refinement adds a seeded underwater channel, separate kelp b
 
 ## Final submission
 
-The final hand-in links, documentation map, procedural-content summary, debug-layer notes, asset disclosure and learning journey are collected in [FINAL_SUBMISSION_LINKS.md](FINAL_SUBMISSION_LINKS.md). The public website link is filled in there after the production deployment is verified.
+The final hand-in links, documentation map, procedural-content summary, debug-layer notes, asset disclosure and learning journey are collected in [FINAL_SUBMISSION_LINKS.md](FINAL_SUBMISSION_LINKS.md). [Open the public final website](https://procedural-world-building-jiawenhii.vercel.app/).
 
 ## Birthday Atlas — local November 17 prototype
 

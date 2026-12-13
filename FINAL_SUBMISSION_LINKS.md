@@ -2,7 +2,7 @@
 
 ## Public links
 
-- Website: **to be filled after the final Vercel deployment**
+- Website: <https://procedural-world-building-jiawenhii.vercel.app/>
 - GitHub repository: <https://github.com/giawenchen/Procedural-World-Building>
 
 ## Table of contents
@@ -16,7 +16,7 @@
 
 ## What to open
 
-The landing page is the final route. The Birthday Atlas route can be opened with `?birthdays=1`. The procedural shore study can be opened with `?shorestudy=1`. These routes share the same seeded habitat data and visual language, while exposing different views of the project.
+The landing page is the final route. The Birthday Atlas route can be opened with [`?birthdays=1`](https://procedural-world-building-jiawenhii.vercel.app/?birthdays=1). The procedural shore study can be opened with [`?shorestudy=1`](https://procedural-world-building-jiawenhii.vercel.app/?shorestudy=1). These routes share the same seeded habitat data and visual language, while exposing different views of the project.
 
 ## Procedural content
 
